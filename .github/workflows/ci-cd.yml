@@ -58,7 +58,9 @@ jobs:
         run: php artisan test --stop-on-failure
 
       - name: Verify Frontend JS Syntax
-        run: node --check public/js/astra-app.js
+        run: |
+          node --check public/js/astra-app.js
+          node --check public/js/astra-divination.js
 
   build-production-image:
     name: Build Production Docker Image
