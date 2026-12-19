@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 360">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#1e2d4d"/>
+      <stop offset="100%" stop-color="#111a2e"/>
+    </radialGradient>
+  </defs>
+  <rect width="220" height="360" rx="14" fill="url(#bg)"/>
+  <rect x="8" y="8" width="204" height="344" rx="10" fill="none" stroke="#d4a656" stroke-width="1.5" opacity="0.85"/>
+  <rect x="14" y="14" width="192" height="332" rx="7" fill="none" stroke="#d4a656" stroke-width="0.7" opacity="0.5"/>
+
+  <!-- 4 Corner Crescent Moons -->
+  <g fill="#d4a656" stroke="#d4a656" stroke-width="0.8">
+    <circle cx="38" cy="40" r="15" fill="none" opacity="0.65"/>
+    <path d="M41 29 A11 11 0 1 0 41 51 A8.5 8.5 0 1 1 41 29 Z"/>
+    <circle cx="182" cy="40" r="15" fill="none" opacity="0.65"/>
+    <path d="M179 29 A11 11 0 1 1 179 51 A8.5 8.5 0 1 0 179 29 Z"/>
+    <circle cx="38" cy="320" r="15" fill="none" opacity="0.65"/>
+    <path d="M41 309 A11 11 0 1 0 41 331 A8.5 8.5 0 1 1 41 309 Z"/>
+    <circle cx="182" cy="320" r="15" fill="none" opacity="0.65"/>
+    <path d="M179 309 A11 11 0 1 1 179 331 A8.5 8.5 0 1 0 179 309 Z"/>
+  </g>
+
+  <!-- Central Sacred Orbit & Stars -->
+  <ellipse cx="110" cy="180" rx="72" ry="118" fill="none" stroke="#d4a656" stroke-width="0.7" stroke-dasharray="3 4" opacity="0.45"/>
+  <g fill="#e5be73" opacity="0.8">
+    <circle cx="110" cy="44" r="2.2"/><circle cx="110" cy="316" r="2.2"/>
+    <circle cx="34" cy="180" r="1.8"/><circle cx="186" cy="180" r="1.8"/>
+    <circle cx="64" cy="96" r="1.4"/><circle cx="156" cy="96" r="1.4"/>
+    <circle cx="64" cy="264" r="1.4"/><circle cx="156" cy="264" r="1.4"/>
+  </g>
+
+  <!-- Radiant Golden Sun Centerpiece -->
+  <g transform="translate(110,180)">
+    <g stroke="#d4a656" stroke-width="2.2" stroke-linecap="round">
+      <line x1="0" y1="-54" x2="0" y2="-34"/><line x1="0" y1="34" x2="0" y2="54"/>
+      <line x1="-54" y1="0" x2="-34" y2="0"/><line x1="34" y1="0" x2="54" y2="0"/>
+      <line x1="-38" y1="-38" x2="-24" y2="-24"/><line x1="24" y1="24" x2="38" y2="38"/>
+      <line x1="38" y1="-38" x2="24" y2="-24"/><line x1="-24" y1="24" x2="-38" y2="38"/>
+      <line x1="-20" y1="-49" x2="-13" y2="-32"/><line x1="20" y1="-49" x2="13" y2="-32"/>
+      <line x1="-20" y1="49" x2="-13" y2="32"/><line x1="20" y1="49" x2="13" y2="32"/>
+      <line x1="-49" y1="-20" x2="-32" y2="-13"/><line x1="49" y1="-20" x2="32" y2="-13"/>
+      <line x1="-49" y1="20" x2="-32" y2="13"/><line x1="49" y1="20" x2="32" y2="13"/>
+    </g>
+    <circle r="30" fill="#d4a656" stroke="#f0cf89" stroke-width="1.5"/>
+    <circle r="24" fill="#c99848"/>
+    <circle cx="-8" cy="-4" r="2.2" fill="#18233c"/>
+    <circle cx="8" cy="-4" r="2.2" fill="#18233c"/>
+    <path d="M-9 7 Q0 14 9 7" fill="none" stroke="#18233c" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

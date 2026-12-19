@@ -1,0 +1,71 @@
+name: ASTRA CI/CD Pipeline
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  test-and-quality:
+    name: Test & Security Checks (PHP 8.3 + PostgreSQL 16)
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_DB: astra_test
+          POSTGRES_USER: astra
+          POSTGRES_PASSWORD: astra_test_password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup PHP 8.3
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: pdo_pgsql, pdo_sqlite, intl, mbstring, openssl, bcmath
+          coverage: none
+
+      - name: Install Composer dependencies
+        run: composer install --prefer-dist --no-interaction --no-progress
+
+      - name: Configure Test Environment
+        run: |
+          cp .env.example .env
+          php artisan key:generate
+        env:
+          DB_CONNECTION: pgsql
+          DB_HOST: 127.0.0.1
+          DB_PORT: 5432
+          DB_DATABASE: astra_test
+          DB_USERNAME: astra
+          DB_PASSWORD: astra_test_password
+
+      - name: Run Migrations & Seeders on PostgreSQL 16
+        run: php artisan migrate:fresh --seed --force
+
+      - name: Run Full PHPUnit Suite (Unit + Integration + Security + Performance)
+        run: php artisan test --stop-on-failure
+
+      - name: Verify Frontend JS Syntax
+        run: node --check public/js/astra-app.js
+
+  build-production-image:
+    name: Build Production Docker Image
+    needs: test-and-quality
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Docker Image
+        run: docker build -t astra-app:${{ github.sha }} .

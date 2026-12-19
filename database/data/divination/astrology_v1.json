@@ -1,0 +1,44 @@
+{
+  "system": "ASTROLOGY",
+  "school": "Tropical Zodiac · Whole Sign Houses",
+  "version": "1.0.0",
+  "references": [
+    "Jean Meeus (1998), Astronomical Algorithms (2nd Ed.) — Julian Day, Solar/Lunar & Sidereal Time",
+    "JPL / NASA Standish Approximate Positions of the Major Planets (J2000.0)",
+    "ASTRA Curated Tropical Whole Sign Reference v1.0.0"
+  ],
+  "signs": ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"],
+  "planets": {
+    "Sun": { "symbol": "☉", "name_i18n": { "vi": "Mặt Trời", "en": "Sun" }, "domain_i18n": { "vi": "Bản sắc cốt lõi, sinh lực và mục đích sống", "en": "Core identity, vitality, and life purpose" } },
+    "Moon": { "symbol": "☽", "name_i18n": { "vi": "Mặt Trăng", "en": "Moon" }, "domain_i18n": { "vi": "Thế giới cảm xúc, nhu cầu an toàn và phản xạ nội tâm", "en": "Emotional landscape, comfort needs, and inner rhythm" } },
+    "Mercury": { "symbol": "☿", "name_i18n": { "vi": "Sao Thủy", "en": "Mercury" }, "domain_i18n": { "vi": "Tư duy, cách học hỏi và phong cách giao tiếp", "en": "Thinking style, learning, and communication" } },
+    "Venus": { "symbol": "♀", "name_i18n": { "vi": "Sao Kim", "en": "Venus" }, "domain_i18n": { "vi": "Giá trị thẩm mỹ, tình cảm và cách kết nối hài hòa", "en": "Values, affection, aesthetics, and relational harmony" } },
+    "Mars": { "symbol": "♂", "name_i18n": { "vi": "Sao Hỏa", "en": "Mars" }, "domain_i18n": { "vi": "Động lực hành động, bản lĩnh và cách xử lý thử thách", "en": "Drive, assertiveness, and action style" } },
+    "Jupiter": { "symbol": "♃", "name_i18n": { "vi": "Sao Mộc", "en": "Jupiter" }, "domain_i18n": { "vi": "Sự mở rộng, niềm tin, tri thức và cơ hội phát triển", "en": "Growth, wisdom, optimism, and expansion" } },
+    "Saturn": { "symbol": "♄", "name_i18n": { "vi": "Sao Thổ", "en": "Saturn" }, "domain_i18n": { "vi": "Kỷ luật, trách nhiệm, cấu trúc và sự trưởng thành dài hạn", "en": "Discipline, structure, responsibility, and mastery" } },
+    "Uranus": { "symbol": "♅", "name_i18n": { "vi": "Sao Thiên Vương", "en": "Uranus" }, "domain_i18n": { "vi": "Đổi mới, độc lập và góc nhìn đột phá", "en": "Innovation, independence, and original perspective" } },
+    "Neptune": { "symbol": "♆", "name_i18n": { "vi": "Sao Hải Vương", "en": "Neptune" }, "domain_i18n": { "vi": "Trực giác, trí tưởng tượng và lý tưởng tinh thần", "en": "Imagination, intuition, and subtle ideals" } },
+    "Pluto": { "symbol": "♇", "name_i18n": { "vi": "Sao Diêm Vương", "en": "Pluto" }, "domain_i18n": { "vi": "Chuyển hóa sâu sắc, tái sinh và nội lực bền bỉ", "en": "Deep transformation, resilience, and renewal" } }
+  },
+  "houses": {
+    "1": { "vi": "Nhà 1 — Bản thân & Phong thái bên ngoài", "en": "1st House — Self & Outward Presence" },
+    "2": { "vi": "Nhà 2 — Tài chính cá nhân & Giá trị tự thân", "en": "2nd House — Resources & Personal Values" },
+    "3": { "vi": "Nhà 3 — Giao tiếp, học hỏi & Môi trường gần", "en": "3rd House — Communication & Everyday Learning" },
+    "4": { "vi": "Nhà 4 — Gia đình, cội nguồn & Chốn bình an", "en": "4th House — Home, Roots & Inner Foundation" },
+    "5": { "vi": "Nhà 5 — Sáng tạo, niềm vui & Biểu đạt cá nhân", "en": "5th House — Creativity, Joy & Self-Expression" },
+    "6": { "vi": "Nhà 6 — Thói quen hàng ngày, công việc & Sức khỏe", "en": "6th House — Daily Craft, Routines & Well-being" },
+    "7": { "vi": "Nhà 7 — Đối tác, hôn nhân & Cam kết 1-1", "en": "7th House — Partnerships & Committed Bonds" },
+    "8": { "vi": "Nhà 8 — Chia sẻ sâu, chuyển hóa & Nguồn lực chung", "en": "8th House — Shared Resources & Transformation" },
+    "9": { "vi": "Nhà 9 — Triết lý sống, học thuật cao & Khám phá", "en": "9th House — Philosophy, Higher Learning & Exploration" },
+    "10": { "vi": "Nhà 10 — Sự nghiệp, vai trò xã hội & Thành tựu", "en": "10th House — Career, Vocation & Public Contribution" },
+    "11": { "vi": "Nhà 11 — Cộng đồng, tình bạn & Tầm nhìn tương lai", "en": "11th House — Community, Alliances & Future Vision" },
+    "12": { "vi": "Nhà 12 — Nội tâm tĩnh lặng, chiêm nghiệm & Hồi phục", "en": "12th House — Solitude, Reflection & Renewal" }
+  },
+  "aspects": [
+    { "code": "CONJUNCTION", "angle": 0, "orb": 8.0, "nature": "FUSION", "name_i18n": { "vi": "Trùng tụ (0°)", "en": "Conjunction (0°)" } },
+    { "code": "SEXTILE", "angle": 60, "orb": 5.0, "nature": "HARMONIOUS", "name_i18n": { "vi": "Lục hợp (60°)", "en": "Sextile (60°)" } },
+    { "code": "SQUARE", "angle": 90, "orb": 6.0, "nature": "DYNAMIC", "name_i18n": { "vi": "Vuông góc (90°)", "en": "Square (90°)" } },
+    { "code": "TRINE", "angle": 120, "orb": 6.0, "nature": "HARMONIOUS", "name_i18n": { "vi": "Tam hợp (120°)", "en": "Trine (120°)" } },
+    { "code": "OPPOSITION", "angle": 180, "orb": 8.0, "nature": "POLAR", "name_i18n": { "vi": "Đối xung (180°)", "en": "Opposition (180°)" } }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "system": "TUVI",
+  "school": "Tử Vi Nam Phái (Lịch Việt Nam UTC+7)",
+  "version": "1.0.0",
+  "references": [
+    "Hồ Ngọc Đức — Thuật toán chuyển đổi Âm lịch Việt Nam (UTC+7, Thiên văn chính xác)",
+    "Văn Đằng Thái Thứ Lang — Tử Vi Đẩu Số Tân Biên (Quy tắc an sao Nam Phái)",
+    "ASTRA Curated Tử Vi Nam Phái Reference v1.0.0"
+  ],
+  "palaces": [
+    { "code": "MENH", "name_i18n": { "vi": "Mệnh", "en": "Life / Self Palace" }, "domain_i18n": { "vi": "Bản chất cốt lõi, khí chất và khuynh hướng sống", "en": "Core temperament, identity, and life orientation" } },
+    { "code": "PHU_MAU", "name_i18n": { "vi": "Phụ Mẫu", "en": "Parents Palace" }, "domain_i18n": { "vi": "Quan hệ với cha mẹ, người dẫn dắt và cấp trên", "en": "Parents, mentors, and authority figures" } },
+    { "code": "PHUC_DUC", "name_i18n": { "vi": "Phúc Đức", "en": "Fortune & Spirit Palace" }, "domain_i18n": { "vi": "Đời sống tinh thần, tâm an và giá trị dòng tộc", "en": "Inner peace, mental well-being, and ancestral roots" } },
+    { "code": "DIEN_TRACH", "name_i18n": { "vi": "Điền Trạch", "en": "Property & Home Palace" }, "domain_i18n": { "vi": "Nơi ở, tài sản tích lũy và sự ổn định gia cư", "en": "Home environment, stability, and tangible assets" } },
+    { "code": "QUAN_LOC", "name_i18n": { "vi": "Quan Lộc", "en": "Career Palace" }, "domain_i18n": { "vi": "Sự nghiệp, phong cách làm việc và định hướng nghề nghiệp", "en": "Career path, work style, and professional growth" } },
+    { "code": "NO_BOC", "name_i18n": { "vi": "Nô Bộc", "en": "Friends & Peers Palace" }, "domain_i18n": { "vi": "Bạn bè, đồng nghiệp và mạng lưới cộng tác", "en": "Peers, colleagues, and collaborative networks" } },
+    { "code": "THIEN_DI", "name_i18n": { "vi": "Thiên Di", "en": "Travel & Outer World Palace" }, "domain_i18n": { "vi": "Tương tác xã hội, di chuyển và cơ hội bên ngoài", "en": "Social presence, mobility, and external opportunities" } },
+    { "code": "TAT_ACH", "name_i18n": { "vi": "Tật Ách", "en": "Health & Resilience Palace" }, "domain_i18n": { "vi": "Thói quen chăm sóc sức khỏe và sức bền thân tâm", "en": "Wellness habits, stress signals, and resilience" } },
+    { "code": "TAI_BACH", "name_i18n": { "vi": "Tài Bạch", "en": "Wealth Palace" }, "domain_i18n": { "vi": "Cách tạo lập, quản lý tài chính và giá trị lao động", "en": "Income generation, financial habits, and stewardship" } },
+    { "code": "TU_TUC", "name_i18n": { "vi": "Tử Tức", "en": "Children & Legacy Palace" }, "domain_i18n": { "vi": "Con cái, thế hệ kế cận và di sản tinh thần", "en": "Children, mentees, and creative legacy" } },
+    { "code": "PHU_THE", "name_i18n": { "vi": "Phu Thê", "en": "Spouse & Partnership Palace" }, "domain_i18n": { "vi": "Tình cảm lứa đôi, hôn nhân và cách đồng hành 1-1", "en": "Romantic partnership, marriage, and mutual dynamics" } },
+    { "code": "HUYNH_DE", "name_i18n": { "vi": "Huynh Đệ", "en": "Siblings Palace" }, "domain_i18n": { "vi": "Anh chị em và các mối quan hệ thân hữu gần gũi", "en": "Siblings and close peer bonds" } }
+  ],
+  "main_stars": {
+    "Tử Vi": { "element": "Thổ", "meaning_i18n": { "vi": "Chủ về khí chất lãnh đạo, bao quát, trọng thể diện và khả năng điều phối.", "en": "Leadership, broad perspective, dignity, and orchestration." } },
+    "Thiên Cơ": { "element": "Mộc", "meaning_i18n": { "vi": "Tư duy linh hoạt, mưu lược, nhạy bén phân tích và giỏi thích nghi.", "en": "Agility, strategic thinking, adaptability, and insight." } },
+    "Thái Dương": { "element": "Hỏa", "meaning_i18n": { "vi": "Quang minh, nhiệt huyết, tinh thần cống hiến và lan tỏa năng lượng.", "en": "Radiant energy, generosity, visibility, and public drive." } },
+    "Vũ Khúc": { "element": "Kim", "meaning_i18n": { "vi": "Quyết đoán, thực tế, kỷ luật tài chính và chú trọng hiệu quả.", "en": "Decisiveness, practicality, financial discipline, and execution." } },
+    "Thiên Đồng": { "element": "Thủy", "meaning_i18n": { "vi": "Ôn hòa, lạc quan, ưa trải nghiệm mới và giàu lòng nhân hậu.", "en": "Warmth, optimism, curiosity, and gentle adaptability." } },
+    "Liêm Trinh": { "element": "Hỏa", "meaning_i18n": { "vi": "Nguyên tắc, sắc sảo, giàu đam mê và có năng lực tổ chức mạnh.", "en": "Integrity, passion, sharpness, and organizational drive." } },
+    "Thiên Phủ": { "element": "Thổ", "meaning_i18n": { "vi": "Điềm đạm, vững chãi, giỏi quản trị nguồn lực và xây nền bền vững.", "en": "Steadiness, stewardship, resource management, and durable growth." } },
+    "Thái Âm": { "element": "Thủy", "meaning_i18n": { "vi": "Tinh tế, giàu cảm xúc, thẩm mỹ cao và tích lũy âm thầm bền bỉ.", "en": "Refinement, emotional depth, aesthetics, and quiet accumulation." } },
+    "Tham Lang": { "element": "Thủy", "meaning_i18n": { "vi": "Đa tài, giao tiếp cuốn hút, nhiều khát vọng và ham học hỏi đa lĩnh vực.", "en": "Versatility, charisma, ambition, and broad curiosity." } },
+    "Cự Môn": { "element": "Thủy", "meaning_i18n": { "vi": "Khả năng ngôn luận, phản biện sắc bén và đào sâu bản chất vấn đề.", "en": "Articulation, critical inquiry, research, and deep questioning." } },
+    "Thiên Tướng": { "element": "Thủy", "meaning_i18n": { "vi": "Trung thực, công minh, trọng chữ tín và có năng lực phò tá/điều hành.", "en": "Trustworthiness, fairness, composure, and supportive leadership." } },
+    "Thiên Lương": { "element": "Mộc", "meaning_i18n": { "vi": "Chín chắn, bao dung, thích cố vấn và hướng về giá trị chuẩn mực.", "en": "Maturity, wisdom, mentorship, and principled care." } },
+    "Thất Sát": { "element": "Kim", "meaning_i18n": { "vi": "Bản lĩnh độc lập, dám đột phá và mạnh mẽ trước hoàn cảnh khó.", "en": "Independence, courage, pioneering resolve under challenge." } },
+    "Phá Quân": { "element": "Thủy", "meaning_i18n": { "vi": "Tinh thần cải cách, tiên phong đổi mới và vượt qua lối mòn cũ.", "en": "Reform, bold renewal, and breaking outdated patterns." } }
+  },
+  "tu_hoa_by_stem": {
+    "0": ["Liêm Trinh", "Phá Quân", "Vũ Khúc", "Thái Dương"],
+    "1": ["Thiên Cơ", "Thiên Lương", "Tử Vi", "Thái Âm"],
+    "2": ["Thiên Đồng", "Thiên Cơ", "Văn Xương", "Liêm Trinh"],
+    "3": ["Thái Âm", "Thiên Đồng", "Thiên Cơ", "Cự Môn"],
+    "4": ["Tham Lang", "Thái Âm", "Hữu Bật", "Thiên Cơ"],
+    "5": ["Vũ Khúc", "Tham Lang", "Thiên Lương", "Văn Khúc"],
+    "6": ["Thái Dương", "Vũ Khúc", "Thái Âm", "Thiên Đồng"],
+    "7": ["Cự Môn", "Thái Dương", "Văn Khúc", "Văn Xương"],
+    "8": ["Thiên Lương", "Tử Vi", "Tả Phù", "Vũ Khúc"],
+    "9": ["Phá Quân", "Cự Môn", "Thái Âm", "Tham Lang"]
+  }
+}

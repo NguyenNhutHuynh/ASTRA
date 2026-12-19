@@ -1,0 +1,2881 @@
+{
+    "system": "TAROT",
+    "school": "Rider-Waite-Smith",
+    "version": "1.0.0",
+    "references": [
+        "A. E. Waite (1910), The Pictorial Key to the Tarot",
+        "ASTRA Curated RWS Standard Reference v1.0.0"
+    ],
+    "spreads": {
+        "single": {
+            "name_i18n": {
+                "vi": "1 Lá · Thông điệp chiêm nghiệm",
+                "en": "1 Card · Daily Reflection"
+            },
+            "positions": [
+                {
+                    "code": "insight",
+                    "name_i18n": {
+                        "vi": "Thông điệp trọng tâm",
+                        "en": "Core Insight"
+                    }
+                }
+            ]
+        },
+        "three_card_time": {
+            "name_i18n": {
+                "vi": "3 Lá · Quá khứ – Hiện tại – Xu hướng",
+                "en": "3 Cards · Past – Present – Direction"
+            },
+            "positions": [
+                {
+                    "code": "past",
+                    "name_i18n": {
+                        "vi": "Nền tảng quá khứ",
+                        "en": "Past Context"
+                    }
+                },
+                {
+                    "code": "present",
+                    "name_i18n": {
+                        "vi": "Hiện tại",
+                        "en": "Present"
+                    }
+                },
+                {
+                    "code": "direction",
+                    "name_i18n": {
+                        "vi": "Xu hướng gợi mở",
+                        "en": "Emerging Direction"
+                    }
+                }
+            ]
+        },
+        "three_card_action": {
+            "name_i18n": {
+                "vi": "3 Lá · Tình huống – Hành động – Góc nhìn",
+                "en": "3 Cards · Situation – Action – Perspective"
+            },
+            "positions": [
+                {
+                    "code": "situation",
+                    "name_i18n": {
+                        "vi": "Tình huống",
+                        "en": "Situation"
+                    }
+                },
+                {
+                    "code": "action",
+                    "name_i18n": {
+                        "vi": "Hành động gợi ý",
+                        "en": "Mindful Action"
+                    }
+                },
+                {
+                    "code": "perspective",
+                    "name_i18n": {
+                        "vi": "Góc nhìn mới",
+                        "en": "Fresh Perspective"
+                    }
+                }
+            ]
+        },
+        "five_card_clarity": {
+            "name_i18n": {
+                "vi": "5 Lá · Bản đồ sáng rõ quyết định",
+                "en": "5 Cards · Decision Clarity Spread"
+            },
+            "positions": [
+                {
+                    "code": "core",
+                    "name_i18n": {
+                        "vi": "Trọng tâm vấn đề",
+                        "en": "Core Theme"
+                    }
+                },
+                {
+                    "code": "challenge",
+                    "name_i18n": {
+                        "vi": "Thử thách",
+                        "en": "Challenge"
+                    }
+                },
+                {
+                    "code": "hidden",
+                    "name_i18n": {
+                        "vi": "Yếu tố ẩn",
+                        "en": "Unseen Factor"
+                    }
+                },
+                {
+                    "code": "advice",
+                    "name_i18n": {
+                        "vi": "Gợi ý hành động",
+                        "en": "Guidance"
+                    }
+                },
+                {
+                    "code": "outcome",
+                    "name_i18n": {
+                        "vi": "Hướng phát triển",
+                        "en": "Potential Direction"
+                    }
+                }
+            ]
+        }
+    },
+    "cards": [
+        {
+            "canonical_code": "TAROT_RWS_MAJ_00",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 0,
+            "element": "Air",
+            "astrology_correspondence": "Uranus",
+            "name_i18n": {
+                "vi": "The Fool (Kẻ Khờ)",
+                "en": "The Fool"
+            },
+            "keywords_upright": {
+                "vi": "Khởi đầu mới, cởi mở, niềm tin",
+                "en": "New beginnings, openness, trust"
+            },
+            "keywords_reversed": {
+                "vi": "Thiếu thận trọng, do dự quá mức",
+                "en": "Recklessness, hesitation"
+            },
+            "meaning_upright": {
+                "vi": "Sẵn sàng bước vào chặng đường mới với tâm thế học hỏi.",
+                "en": "Embracing a fresh start with curiosity and openness."
+            },
+            "meaning_reversed": {
+                "vi": "Cần rà soát rủi ro thực tế trước khi nhảy vọt.",
+                "en": "Pause to evaluate practical risks before leaping."
+            },
+            "reflection_prompt": {
+                "vi": "Điều gì khiến bạn hào hứng muốn thử nghiệm ngay lúc này?",
+                "en": "What new path feels genuinely worth exploring right now?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m00.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m00.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_00.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_01",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 1,
+            "element": "Air",
+            "astrology_correspondence": "Mercury",
+            "name_i18n": {
+                "vi": "The Magician (Ảo Thuật Gia)",
+                "en": "The Magician"
+            },
+            "keywords_upright": {
+                "vi": "Chủ động, tập trung nguồn lực, sáng tạo",
+                "en": "Agency, resourcefulness, focus"
+            },
+            "keywords_reversed": {
+                "vi": "Phân tán năng lượng, thiếu rõ ràng",
+                "en": "Scattered focus, untapped potential"
+            },
+            "meaning_upright": {
+                "vi": "Bạn đã có đủ công cụ và kỹ năng để biến ý tưởng thành hành động.",
+                "en": "You already hold the skills and resources to act purposefully."
+            },
+            "meaning_reversed": {
+                "vi": "Kiểm tra xem bạn có đang dàn trải quá nhiều mục tiêu không.",
+                "en": "Notice whether your energy is spread across too many goals."
+            },
+            "reflection_prompt": {
+                "vi": "Kỹ năng nào bạn đang có sẵn nhưng chưa khai thác hết?",
+                "en": "Which existing skill can you apply more deliberately today?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m01.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m01.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_01.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_02",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 2,
+            "element": "Water",
+            "astrology_correspondence": "Moon",
+            "name_i18n": {
+                "vi": "The High Priestess (Nữ Tư Tế)",
+                "en": "The High Priestess"
+            },
+            "keywords_upright": {
+                "vi": "Trực giác, tĩnh lặng, chiều sâu",
+                "en": "Intuition, stillness, inner depth"
+            },
+            "keywords_reversed": {
+                "vi": "Bị nhiễu bởi tiếng ồn bên ngoài",
+                "en": "External noise, ignored intuition"
+            },
+            "meaning_upright": {
+                "vi": "Lắng nghe sự quan sát tĩnh lặng trước khi đưa ra kết luận.",
+                "en": "Trust quiet observation and inner discernment before deciding."
+            },
+            "meaning_reversed": {
+                "vi": "Thông tin có thể chưa đầy đủ; hãy dành khoảng lặng tự đối thoại.",
+                "en": "Information may be incomplete; create space to hear yourself clearly."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn đang cảm nhận điều gì phía sau bề nổi của tình huống?",
+                "en": "What quiet signal beneath the surface deserves your attention?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m02.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m02.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_02.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_03",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 3,
+            "element": "Earth",
+            "astrology_correspondence": "Venus",
+            "name_i18n": {
+                "vi": "The Empress (Nữ Hoàng)",
+                "en": "The Empress"
+            },
+            "keywords_upright": {
+                "vi": "Nuôi dưỡng, sáng tạo, sung túc",
+                "en": "Nurturing, creativity, abundance"
+            },
+            "keywords_reversed": {
+                "vi": "Quá tải chăm lo, cạn năng lượng",
+                "en": "Creative block, neglecting self-care"
+            },
+            "meaning_upright": {
+                "vi": "Giai đoạn thuận lợi để nuôi dưỡng dự án và chăm sóc đời sống tinh thần.",
+                "en": "A fertile phase for nurturing projects and well-being."
+            },
+            "meaning_reversed": {
+                "vi": "Hãy ưu tiên hồi phục năng lượng cho chính mình trước.",
+                "en": "Prioritize restoring your own energy before overgiving."
+            },
+            "reflection_prompt": {
+                "vi": "Điều gì giúp bạn cảm thấy được nuôi dưỡng và tràn đầy sức sống?",
+                "en": "What helps you feel genuinely nourished and creative?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m03.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m03.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_03.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_04",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 4,
+            "element": "Fire",
+            "astrology_correspondence": "Aries",
+            "name_i18n": {
+                "vi": "The Emperor (Hoàng Đế)",
+                "en": "The Emperor"
+            },
+            "keywords_upright": {
+                "vi": "Cấu trúc, kỷ luật, trách nhiệm",
+                "en": "Structure, discipline, stewardship"
+            },
+            "keywords_reversed": {
+                "vi": "Cứng nhắc, kiểm soát quá mức",
+                "en": "Rigidity, over-control"
+            },
+            "meaning_upright": {
+                "vi": "Thiết lập nguyên tắc rõ ràng và khung kế hoạch vững chắc.",
+                "en": "Establish clear boundaries and a dependable structure."
+            },
+            "meaning_reversed": {
+                "vi": "Linh hoạt hơn để tránh áp lực kiểm soát mọi chi tiết.",
+                "en": "Soften rigid expectations so collaboration can breathe."
+            },
+            "reflection_prompt": {
+                "vi": "Ranh giới hay kỷ luật nào sẽ giúp bạn bình an hơn?",
+                "en": "What clear structure or boundary would bring you steadiness?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m04.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m04.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_04.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_05",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 5,
+            "element": "Earth",
+            "astrology_correspondence": "Taurus",
+            "name_i18n": {
+                "vi": "The Hierophant (Giáo Hoàng)",
+                "en": "The Hierophant"
+            },
+            "keywords_upright": {
+                "vi": "Truyền thống, học hỏi bài bản, giá trị",
+                "en": "Tradition, mentorship, shared values"
+            },
+            "keywords_reversed": {
+                "vi": "Rập khuôn, ngại đổi mới",
+                "en": "Dogma, questioning conventions"
+            },
+            "meaning_upright": {
+                "vi": "Tìm lời khuyên từ người đi trước hoặc nền tảng kiến thức chính thống.",
+                "en": "Seek grounded mentorship and time-tested frameworks."
+            },
+            "meaning_reversed": {
+                "vi": "Xem xét lại những quy tắc cũ nào không còn phù hợp với bạn.",
+                "en": "Examine which inherited rules no longer fit your current values."
+            },
+            "reflection_prompt": {
+                "vi": "Giá trị cốt lõi nào đang dẫn dắt lựa chọn của bạn?",
+                "en": "Which core principle guides your decisions right now?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m05.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m05.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_05.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_06",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 6,
+            "element": "Air",
+            "astrology_correspondence": "Gemini",
+            "name_i18n": {
+                "vi": "The Lovers (Tình Nhân)",
+                "en": "The Lovers"
+            },
+            "keywords_upright": {
+                "vi": "Lựa chọn có ý thức, hài hòa, gắn kết",
+                "en": "Aligned choice, harmony, connection"
+            },
+            "keywords_reversed": {
+                "vi": "Mâu thuẫn nội tâm, lệch giá trị",
+                "en": "Misalignment, indecision"
+            },
+            "meaning_upright": {
+                "vi": "Đưa ra lựa chọn nhất quán với giá trị thật của bản thân.",
+                "en": "Choose in alignment with your authentic values and commitments."
+            },
+            "meaning_reversed": {
+                "vi": "Làm rõ điều bạn thực sự coi trọng để gỡ bỏ sự giằng co.",
+                "en": "Clarify what matters most to resolve inner tension."
+            },
+            "reflection_prompt": {
+                "vi": "Lựa chọn nào phản ánh đúng con người bạn muốn trở thành?",
+                "en": "Which choice best honors your authentic values?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m06.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m06.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_06.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_07",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 7,
+            "element": "Water",
+            "astrology_correspondence": "Cancer",
+            "name_i18n": {
+                "vi": "The Chariot (Chiến Xa)",
+                "en": "The Chariot"
+            },
+            "keywords_upright": {
+                "vi": "Quyết tâm, định hướng, làm chủ",
+                "en": "Determination, direction, self-mastery"
+            },
+            "keywords_reversed": {
+                "vi": "Mất lái, nóng vội",
+                "en": "Lack of direction, impatience"
+            },
+            "meaning_upright": {
+                "vi": "Tập trung ý chí và điều phối hai lực đối lập về cùng một mục tiêu.",
+                "en": "Channel focus and steer competing priorities toward one goal."
+            },
+            "meaning_reversed": {
+                "vi": "Chậm lại để xác định lại đích đến thay vì tăng tốc mù quáng.",
+                "en": "Slow down to recalibrate direction rather than forcing speed."
+            },
+            "reflection_prompt": {
+                "vi": "Mục tiêu duy nhất nào cần toàn bộ sự tập trung của bạn?",
+                "en": "Which single direction deserves your focused momentum?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m07.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m07.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_07.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_08",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 8,
+            "element": "Fire",
+            "astrology_correspondence": "Leo",
+            "name_i18n": {
+                "vi": "Strength (Sức Mạnh)",
+                "en": "Strength"
+            },
+            "keywords_upright": {
+                "vi": "Bản lĩnh mềm dẻo, kiên nhẫn, từ bi",
+                "en": "Quiet courage, patience, compassion"
+            },
+            "keywords_reversed": {
+                "vi": "Tự nghi ngờ, phản ứng nóng nảy",
+                "en": "Self-doubt, impatience"
+            },
+            "meaning_upright": {
+                "vi": "Sức mạnh bền vững đến từ sự điềm tĩnh và kiên nhẫn thay vì cưỡng ép.",
+                "en": "True resilience comes from calm steadiness rather than force."
+            },
+            "meaning_reversed": {
+                "vi": "Đối xử dịu dàng hơn với những giới hạn hiện tại của bản thân.",
+                "en": "Meet your own doubts with patience rather than harsh criticism."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể giữ sự điềm tĩnh bằng cách nào trước thử thách này?",
+                "en": "How can you respond with calm courage instead of force?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m08.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m08.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_08.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_09",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 9,
+            "element": "Earth",
+            "astrology_correspondence": "Virgo",
+            "name_i18n": {
+                "vi": "The Hermit (Ẩn Sĩ)",
+                "en": "The Hermit"
+            },
+            "keywords_upright": {
+                "vi": "Chiêm nghiệm, soi sáng nội tâm, độc lập",
+                "en": "Introspection, inner compass, solitude"
+            },
+            "keywords_reversed": {
+                "vi": "Cô lập quá mức, né tránh",
+                "en": "Excessive isolation, avoidance"
+            },
+            "meaning_upright": {
+                "vi": "Dành không gian riêng tư để tìm câu trả lời sâu sắc từ bên trong.",
+                "en": "Step back briefly to consult your own inner compass."
+            },
+            "meaning_reversed": {
+                "vi": "Đừng tự tách biệt quá lâu; hãy chia sẻ với người tin cậy khi cần.",
+                "en": "Avoid withdrawing too far; reconnect with trusted perspectives."
+            },
+            "reflection_prompt": {
+                "vi": "Nếu tắt hết kỳ vọng bên ngoài, bạn thực sự muốn điều gì?",
+                "en": "Without outside expectations, what truth stands out to you?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m09.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m09.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_09.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_10",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 10,
+            "element": "Fire",
+            "astrology_correspondence": "Jupiter",
+            "name_i18n": {
+                "vi": "Wheel of Fortune (Bánh Xe Số Phận)",
+                "en": "Wheel of Fortune"
+            },
+            "keywords_upright": {
+                "vi": "Chu kỳ chuyển biến, cơ hội, thích nghi",
+                "en": "Cycles of change, turning point, adaptability"
+            },
+            "keywords_reversed": {
+                "vi": "Kháng cự thay đổi, trì trệ",
+                "en": "Resistance to change, feeling stuck"
+            },
+            "meaning_upright": {
+                "vi": "Mọi hoàn cảnh đều vận động theo chu kỳ; hãy chủ động thích nghi.",
+                "en": "Circumstances shift in cycles; stay adaptable to emerging openings."
+            },
+            "meaning_reversed": {
+                "vi": "Tập trung vào phần bạn kiểm soát được thay vì chống lại biến động.",
+                "en": "Focus on what you can steer rather than resisting natural shifts."
+            },
+            "reflection_prompt": {
+                "vi": "Thay đổi hiện tại đang mở ra bài học hay cơ hội nào?",
+                "en": "What opportunity is hidden inside this turning point?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m10.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m10.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_10.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_11",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 11,
+            "element": "Air",
+            "astrology_correspondence": "Libra",
+            "name_i18n": {
+                "vi": "Justice (Công Lý)",
+                "en": "Justice"
+            },
+            "keywords_upright": {
+                "vi": "Minh bạch, công bằng, nhân quả",
+                "en": "Fairness, clarity, accountability"
+            },
+            "keywords_reversed": {
+                "vi": "Thiên vị, né tránh sự thật",
+                "en": "Imbalance, avoiding accountability"
+            },
+            "meaning_upright": {
+                "vi": "Đánh giá khách quan dựa trên dữ kiện thực tế và chịu trách nhiệm rõ ràng.",
+                "en": "Weigh the facts objectively and act with integrity."
+            },
+            "meaning_reversed": {
+                "vi": "Kiểm tra xem có góc nhìn hay trách nhiệm nào đang bị bỏ sót.",
+                "en": "Check whether any blind spot or responsibility needs honest review."
+            },
+            "reflection_prompt": {
+                "vi": "Quyết định nào là công bằng nhất cho cả bạn và người liên quan?",
+                "en": "What action feels most honest and balanced here?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m11.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m11.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_11.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_12",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 12,
+            "element": "Water",
+            "astrology_correspondence": "Neptune",
+            "name_i18n": {
+                "vi": "The Hanged Man (Người Treo Ngược)",
+                "en": "The Hanged Man"
+            },
+            "keywords_upright": {
+                "vi": "Đổi góc nhìn, tạm dừng có chủ đích",
+                "en": "New perspective, mindful pause"
+            },
+            "keywords_reversed": {
+                "vi": "Trì hoãn vô ích, mắc kẹt",
+                "en": "Stalling, futile resistance"
+            },
+            "meaning_upright": {
+                "vi": "Tạm dừng để nhìn vấn đề từ một góc độ hoàn toàn mới.",
+                "en": "Pause deliberately to see the situation from a fresh angle."
+            },
+            "meaning_reversed": {
+                "vi": "Phân biệt giữa việc chờ đợi chín muồi và việc chần chừ né tránh.",
+                "en": "Distinguish mindful reflection from unnecessary delay."
+            },
+            "reflection_prompt": {
+                "vi": "Nếu nhìn tình huống này từ góc độ ngược lại, bạn thấy gì?",
+                "en": "What changes when you view this situation from the opposite angle?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m12.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m12.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_12.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_13",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 13,
+            "element": "Water",
+            "astrology_correspondence": "Scorpio",
+            "name_i18n": {
+                "vi": "Death (Sự Chuyển Hóa)",
+                "en": "Death"
+            },
+            "keywords_upright": {
+                "vi": "Khép lại chu kỳ cũ, tái sinh, chuyển hóa",
+                "en": "Transformation, closure, renewal"
+            },
+            "keywords_reversed": {
+                "vi": "Bám víu quá khứ, sợ thay đổi",
+                "en": "Clinging to the past, fear of closure"
+            },
+            "meaning_upright": {
+                "vi": "Buông bỏ mô thức đã hết vai trò để nhường chỗ cho giai đoạn mới.",
+                "en": "Allow an outdated chapter to close cleanly so renewal can begin."
+            },
+            "meaning_reversed": {
+                "vi": "Nhận diện điều gì bạn đang giữ lại chỉ vì thói quen.",
+                "en": "Notice what you are holding onto purely out of habit."
+            },
+            "reflection_prompt": {
+                "vi": "Điều gì cần được khép lại gọn gàng để bạn bước tiếp nhẹ nhàng?",
+                "en": "What chapter is ready to close so you can move forward?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m13.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m13.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_13.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_14",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 14,
+            "element": "Fire",
+            "astrology_correspondence": "Sagittarius",
+            "name_i18n": {
+                "vi": "Temperance (Chừng Mực)",
+                "en": "Temperance"
+            },
+            "keywords_upright": {
+                "vi": "Cân bằng, điều độ, hòa hợp",
+                "en": "Balance, moderation, integration"
+            },
+            "keywords_reversed": {
+                "vi": "Mất cân bằng, cực đoan",
+                "en": "Imbalance, rushing extremes"
+            },
+            "meaning_upright": {
+                "vi": "Kết hợp hài hòa các yếu tố khác biệt theo nhịp độ bền vững.",
+                "en": "Blend competing priorities patiently into a sustainable rhythm."
+            },
+            "meaning_reversed": {
+                "vi": "Điều chỉnh lại nhịp sinh hoạt hoặc kỳ vọng đang bị lệch.",
+                "en": "Rebalance areas where pace or expectations feel extreme."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn cần điều chỉnh điều gì để tìm lại nhịp độ cân bằng?",
+                "en": "Where could a calmer, more moderate pace serve you best?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m14.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m14.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_14.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_15",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 15,
+            "element": "Earth",
+            "astrology_correspondence": "Capricorn",
+            "name_i18n": {
+                "vi": "The Devil (Ác Quỷ)",
+                "en": "The Devil"
+            },
+            "keywords_upright": {
+                "vi": "Nhận diện ràng buộc, thói quen, tự do ý chí",
+                "en": "Examining attachments, habits, agency"
+            },
+            "keywords_reversed": {
+                "vi": "Gỡ bỏ giới hạn, lấy lại quyền chủ động",
+                "en": "Releasing constraints, reclaiming freedom"
+            },
+            "meaning_upright": {
+                "vi": "Quan sát trung thực những thói quen hoặc nỗi sợ đang chi phối bạn.",
+                "en": "Honestly examine habits, fears, or commitments that feel limiting."
+            },
+            "meaning_reversed": {
+                "vi": "Thời điểm tốt để từng bước tháo gỡ một ràng buộc không lành mạnh.",
+                "en": "A constructive moment to step out of an unhelpful pattern."
+            },
+            "reflection_prompt": {
+                "vi": "Thói quen hay niềm tin giới hạn nào bạn sẵn sàng buông bỏ?",
+                "en": "Which limiting habit or assumption are you ready to outgrow?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m15.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m15.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_15.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_16",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 16,
+            "element": "Fire",
+            "astrology_correspondence": "Mars",
+            "name_i18n": {
+                "vi": "The Tower (Tòa Tháp)",
+                "en": "The Tower"
+            },
+            "keywords_upright": {
+                "vi": "Thức tỉnh đột ngột, phá vỡ nền tảng yếu",
+                "en": "Sudden clarity, clearing fragile foundations"
+            },
+            "keywords_reversed": {
+                "vi": "Trì hoãn thay đổi tất yếu",
+                "en": "Delaying inevitable change"
+            },
+            "meaning_upright": {
+                "vi": "Những cấu trúc không còn vững sẽ bộc lộ để bạn xây lại chân thực hơn.",
+                "en": "Fragile assumptions surface so you can rebuild on firmer truth."
+            },
+            "meaning_reversed": {
+                "vi": "Chủ động cải tổ sớm sẽ nhẹ nhàng hơn chờ biến cố xảy ra.",
+                "en": "Addressing cracks proactively is gentler than waiting for disruption."
+            },
+            "reflection_prompt": {
+                "vi": "Nền tảng nào trong cuộc sống cần được làm lại vững chắc hơn?",
+                "en": "What foundation needs an honest rebuild right now?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m16.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m16.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_16.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_17",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 17,
+            "element": "Air",
+            "astrology_correspondence": "Aquarius",
+            "name_i18n": {
+                "vi": "The Star (Ngôi Sao)",
+                "en": "The Star"
+            },
+            "keywords_upright": {
+                "vi": "Hy vọng, tầm nhìn dài hạn, sự sáng rõ",
+                "en": "Hope, long-term vision, clarity"
+            },
+            "keywords_reversed": {
+                "vi": "Nản lòng tạm thời, mất kết nối mục đích",
+                "en": "Temporary discouragement, lost spark"
+            },
+            "meaning_upright": {
+                "vi": "Giai đoạn hồi phục nhẹ nhàng với định hướng dài hạn ngày càng sáng rõ.",
+                "en": "A calm phase of renewal with growing long-term clarity."
+            },
+            "meaning_reversed": {
+                "vi": "Nhắc lại lý do ban đầu và chăm sóc niềm tin bền bỉ của bạn.",
+                "en": "Reconnect with your deeper purpose and steady self-trust."
+            },
+            "reflection_prompt": {
+                "vi": "Tầm nhìn dài hạn nào đang tiếp thêm động lực cho bạn?",
+                "en": "What long-term vision quietly restores your sense of purpose?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m17.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m17.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_17.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_18",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 18,
+            "element": "Water",
+            "astrology_correspondence": "Pisces",
+            "name_i18n": {
+                "vi": "The Moon (Mặt Trăng)",
+                "en": "The Moon"
+            },
+            "keywords_upright": {
+                "vi": "Tiềm thức, bất định, quan sát sâu",
+                "en": "Subconscious, uncertainty, deep inquiry"
+            },
+            "keywords_reversed": {
+                "vi": "Sương mù dần tan, sự thật rõ ràng hơn",
+                "en": "Fog lifting, emerging clarity"
+            },
+            "meaning_upright": {
+                "vi": "Đừng vội kết luận khi dữ kiện còn mờ; hãy đi từng bước nhỏ kiểm chứng.",
+                "en": "Avoid rushing conclusions in ambiguity; verify step by step."
+            },
+            "meaning_reversed": {
+                "vi": "Những lo âu mơ hồ đang dần được làm rõ bằng thực tế.",
+                "en": "Vague worries are beginning to clear into concrete facts."
+            },
+            "reflection_prompt": {
+                "vi": "Điều gì là sự thật khách quan và điều gì chỉ là nỗi lo suy diễn?",
+                "en": "What is factual here, and what is anxious projection?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m18.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m18.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_18.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_19",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 19,
+            "element": "Fire",
+            "astrology_correspondence": "Sun",
+            "name_i18n": {
+                "vi": "The Sun (Mặt Trời)",
+                "en": "The Sun"
+            },
+            "keywords_upright": {
+                "vi": "Minh bạch, năng lượng tích cực, thành quả",
+                "en": "Clarity, vitality, earned joy"
+            },
+            "keywords_reversed": {
+                "vi": "Tạm khuất sáng, quá khắt khe với bản thân",
+                "en": "Temporary cloudiness, harsh self-critique"
+            },
+            "meaning_upright": {
+                "vi": "Sự rõ ràng, tự tin và kết quả tích cực từ nỗ lực chân thành.",
+                "en": "Warm clarity, vitality, and constructive momentum."
+            },
+            "meaning_reversed": {
+                "vi": "Ghi nhận những bước tiến nhỏ bạn đã đạt được thay vì chỉ nhìn thiếu sót.",
+                "en": "Acknowledge the progress you have already made."
+            },
+            "reflection_prompt": {
+                "vi": "Thành tựu hay niềm vui nhỏ nào hôm nay đáng được bạn trân trọng?",
+                "en": "What genuine progress or warmth can you appreciate today?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m19.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m19.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_19.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_20",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 20,
+            "element": "Fire",
+            "astrology_correspondence": "Pluto",
+            "name_i18n": {
+                "vi": "Judgement (Sự Thức Tỉnh)",
+                "en": "Judgement"
+            },
+            "keywords_upright": {
+                "vi": "Đánh giá lại, tiếng gọi mới, trưởng thành",
+                "en": "Self-reflection, renewal, calling"
+            },
+            "keywords_reversed": {
+                "vi": "Tự phán xét quá nặng, chần chừ",
+                "en": "Self-judgment, hesitation"
+            },
+            "meaning_upright": {
+                "vi": "Nhìn lại chặng đường đã qua với lòng bao dung để bước sang cấp độ mới.",
+                "en": "Review past lessons with compassion and step into a wiser chapter."
+            },
+            "meaning_reversed": {
+                "vi": "Buông bớt sự tự trách cũ để nghe rõ bước đi tiếp theo.",
+                "en": "Release old self-criticism so you can answer what is next."
+            },
+            "reflection_prompt": {
+                "vi": "Bài học lớn nhất từ giai đoạn vừa qua giúp bạn trưởng thành thế nào?",
+                "en": "What key lesson from your past is ready to guide your next step?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m20.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m20.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_20.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_MAJ_21",
+            "arcana": "MAJOR",
+            "suit": null,
+            "number": 21,
+            "element": "Earth",
+            "astrology_correspondence": "Saturn",
+            "name_i18n": {
+                "vi": "The World (Thế Giới)",
+                "en": "The World"
+            },
+            "keywords_upright": {
+                "vi": "Hoàn tất chu kỳ, trọn vẹn, mở rộng",
+                "en": "Completion, wholeness, integration"
+            },
+            "keywords_reversed": {
+                "vi": "Chu kỳ chưa khép trọn, còn bước cuối",
+                "en": "Unfinished loop, final step remaining"
+            },
+            "meaning_upright": {
+                "vi": "Khép lại một hành trình trọn vẹn và tích hợp trọn bài học cho chặng mới.",
+                "en": "Celebrate a completed milestone and integrate what you have learned."
+            },
+            "meaning_reversed": {
+                "vi": "Hoàn tất nốt phần việc nhỏ còn dang dở trước khi mở chương mới.",
+                "en": "Close the final loose end before launching the next cycle."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn muốn ghi nhận điều gì khi khép lại chặng đường này?",
+                "en": "What milestone or integration deserves recognition right now?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/m21.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/m21.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_MAJ_21.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_WANDS_01",
+            "arcana": "MINOR",
+            "suit": "WANDS",
+            "number": 1,
+            "element": "Fire",
+            "astrology_correspondence": "Fire",
+            "name_i18n": {
+                "vi": "Ace of Wands (Át Gậy)",
+                "en": "Ace of Wands"
+            },
+            "keywords_upright": {
+                "vi": "Khởi nguồn tinh khiết, cơ hội mới",
+                "en": "Pure spark, fresh opening"
+            },
+            "keywords_reversed": {
+                "vi": "Chậm khởi động, chưa rõ hướng",
+                "en": "Delayed start, unclear focus"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Khởi nguồn tinh khiết, cơ hội mới trong lĩnh vực đam mê, sáng kiến và hành động.",
+                "en": "Reflects Pure spark, fresh opening in the domain of initiative, energy, and action."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Chậm khởi động, chưa rõ hướng liên quan tới đam mê, sáng kiến và hành động.",
+                "en": "Highlights friction or Delayed start, unclear focus around initiative, energy, and action."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Khởi nguồn tinh khiết, cơ hội mới vào đam mê, sáng kiến và hành động như thế nào trong tuần này?",
+                "en": "How can you bring Pure spark, fresh opening into initiative, energy, and action this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w01.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/w01.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_WANDS_01.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_WANDS_02",
+            "arcana": "MINOR",
+            "suit": "WANDS",
+            "number": 2,
+            "element": "Fire",
+            "astrology_correspondence": "Fire",
+            "name_i18n": {
+                "vi": "Two of Wands (2 Gậy)",
+                "en": "Two of Wands"
+            },
+            "keywords_upright": {
+                "vi": "Cân nhắc lựa chọn, lập kế hoạch",
+                "en": "Planning, weighing options"
+            },
+            "keywords_reversed": {
+                "vi": "Do dự, thiếu cam kết",
+                "en": "Indecision, hesitation"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Cân nhắc lựa chọn, lập kế hoạch trong lĩnh vực đam mê, sáng kiến và hành động.",
+                "en": "Reflects Planning, weighing options in the domain of initiative, energy, and action."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Do dự, thiếu cam kết liên quan tới đam mê, sáng kiến và hành động.",
+                "en": "Highlights friction or Indecision, hesitation around initiative, energy, and action."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Cân nhắc lựa chọn, lập kế hoạch vào đam mê, sáng kiến và hành động như thế nào trong tuần này?",
+                "en": "How can you bring Planning, weighing options into initiative, energy, and action this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w02.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/w02.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_WANDS_02.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_WANDS_03",
+            "arcana": "MINOR",
+            "suit": "WANDS",
+            "number": 3,
+            "element": "Fire",
+            "astrology_correspondence": "Fire",
+            "name_i18n": {
+                "vi": "Three of Wands (3 Gậy)",
+                "en": "Three of Wands"
+            },
+            "keywords_upright": {
+                "vi": "Mở rộng, hợp tác, tín hiệu tiến triển",
+                "en": "Expansion, collaboration, early progress"
+            },
+            "keywords_reversed": {
+                "vi": "Chậm tiến độ, cần chỉnh phối hợp",
+                "en": "Delays, coordination friction"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Mở rộng, hợp tác, tín hiệu tiến triển trong lĩnh vực đam mê, sáng kiến và hành động.",
+                "en": "Reflects Expansion, collaboration, early progress in the domain of initiative, energy, and action."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Chậm tiến độ, cần chỉnh phối hợp liên quan tới đam mê, sáng kiến và hành động.",
+                "en": "Highlights friction or Delays, coordination friction around initiative, energy, and action."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Mở rộng, hợp tác, tín hiệu tiến triển vào đam mê, sáng kiến và hành động như thế nào trong tuần này?",
+                "en": "How can you bring Expansion, collaboration, early progress into initiative, energy, and action this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w03.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/w03.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_WANDS_03.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_WANDS_04",
+            "arcana": "MINOR",
+            "suit": "WANDS",
+            "number": 4,
+            "element": "Fire",
+            "astrology_correspondence": "Fire",
+            "name_i18n": {
+                "vi": "Four of Wands (4 Gậy)",
+                "en": "Four of Wands"
+            },
+            "keywords_upright": {
+                "vi": "Ổn định, nghỉ ngơi, củng cố nền tảng",
+                "en": "Stability, rest, consolidation"
+            },
+            "keywords_reversed": {
+                "vi": "Trì trệ, quá an toàn",
+                "en": "Stagnation, over-caution"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Ổn định, nghỉ ngơi, củng cố nền tảng trong lĩnh vực đam mê, sáng kiến và hành động.",
+                "en": "Reflects Stability, rest, consolidation in the domain of initiative, energy, and action."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Trì trệ, quá an toàn liên quan tới đam mê, sáng kiến và hành động.",
+                "en": "Highlights friction or Stagnation, over-caution around initiative, energy, and action."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Ổn định, nghỉ ngơi, củng cố nền tảng vào đam mê, sáng kiến và hành động như thế nào trong tuần này?",
+                "en": "How can you bring Stability, rest, consolidation into initiative, energy, and action this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w04.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/w04.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_WANDS_04.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_WANDS_05",
+            "arcana": "MINOR",
+            "suit": "WANDS",
+            "number": 5,
+            "element": "Fire",
+            "astrology_correspondence": "Fire",
+            "name_i18n": {
+                "vi": "Five of Wands (5 Gậy)",
+                "en": "Five of Wands"
+            },
+            "keywords_upright": {
+                "vi": "Cọ xát, thử thách, học từ khác biệt",
+                "en": "Friction, challenge, learning through tension"
+            },
+            "keywords_reversed": {
+                "vi": "Tránh né xung đột hoặc vượt qua căng thẳng",
+                "en": "Avoiding conflict or moving past tension"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Cọ xát, thử thách, học từ khác biệt trong lĩnh vực đam mê, sáng kiến và hành động.",
+                "en": "Reflects Friction, challenge, learning through tension in the domain of initiative, energy, and action."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Tránh né xung đột hoặc vượt qua căng thẳng liên quan tới đam mê, sáng kiến và hành động.",
+                "en": "Highlights friction or Avoiding conflict or moving past tension around initiative, energy, and action."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Cọ xát, thử thách, học từ khác biệt vào đam mê, sáng kiến và hành động như thế nào trong tuần này?",
+                "en": "How can you bring Friction, challenge, learning through tension into initiative, energy, and action this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w05.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/w05.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_WANDS_05.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_WANDS_06",
+            "arcana": "MINOR",
+            "suit": "WANDS",
+            "number": 6,
+            "element": "Fire",
+            "astrology_correspondence": "Fire",
+            "name_i18n": {
+                "vi": "Six of Wands (6 Gậy)",
+                "en": "Six of Wands"
+            },
+            "keywords_upright": {
+                "vi": "Hài hòa, ghi nhận, dòng chảy thuận lợi",
+                "en": "Harmony, recognition, constructive flow"
+            },
+            "keywords_reversed": {
+                "vi": "Kỳ vọng lệch nhịp, cần tự định giá",
+                "en": "Imbalanced expectations, self-validation"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Hài hòa, ghi nhận, dòng chảy thuận lợi trong lĩnh vực đam mê, sáng kiến và hành động.",
+                "en": "Reflects Harmony, recognition, constructive flow in the domain of initiative, energy, and action."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Kỳ vọng lệch nhịp, cần tự định giá liên quan tới đam mê, sáng kiến và hành động.",
+                "en": "Highlights friction or Imbalanced expectations, self-validation around initiative, energy, and action."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Hài hòa, ghi nhận, dòng chảy thuận lợi vào đam mê, sáng kiến và hành động như thế nào trong tuần này?",
+                "en": "How can you bring Harmony, recognition, constructive flow into initiative, energy, and action this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w06.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/w06.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_WANDS_06.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_WANDS_07",
+            "arcana": "MINOR",
+            "suit": "WANDS",
+            "number": 7,
+            "element": "Fire",
+            "astrology_correspondence": "Fire",
+            "name_i18n": {
+                "vi": "Seven of Wands (7 Gậy)",
+                "en": "Seven of Wands"
+            },
+            "keywords_upright": {
+                "vi": "Kiên định, đánh giá chiến lược, bền bỉ",
+                "en": "Perseverance, strategy, steady stance"
+            },
+            "keywords_reversed": {
+                "vi": "Mệt mỏi, cần rà soát lại cách làm",
+                "en": "Fatigue, reassessing approach"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Kiên định, đánh giá chiến lược, bền bỉ trong lĩnh vực đam mê, sáng kiến và hành động.",
+                "en": "Reflects Perseverance, strategy, steady stance in the domain of initiative, energy, and action."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Mệt mỏi, cần rà soát lại cách làm liên quan tới đam mê, sáng kiến và hành động.",
+                "en": "Highlights friction or Fatigue, reassessing approach around initiative, energy, and action."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Kiên định, đánh giá chiến lược, bền bỉ vào đam mê, sáng kiến và hành động như thế nào trong tuần này?",
+                "en": "How can you bring Perseverance, strategy, steady stance into initiative, energy, and action this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w07.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/w07.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_WANDS_07.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_WANDS_08",
+            "arcana": "MINOR",
+            "suit": "WANDS",
+            "number": 8,
+            "element": "Fire",
+            "astrology_correspondence": "Fire",
+            "name_i18n": {
+                "vi": "Eight of Wands (8 Gậy)",
+                "en": "Eight of Wands"
+            },
+            "keywords_upright": {
+                "vi": "Chuyển động nhanh, mài giũa kỷ luật",
+                "en": "Momentum, disciplined practice, mastery"
+            },
+            "keywords_reversed": {
+                "vi": "Vội vàng hoặc chững lại vì quá tải",
+                "en": "Haste or stalled focus"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Chuyển động nhanh, mài giũa kỷ luật trong lĩnh vực đam mê, sáng kiến và hành động.",
+                "en": "Reflects Momentum, disciplined practice, mastery in the domain of initiative, energy, and action."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Vội vàng hoặc chững lại vì quá tải liên quan tới đam mê, sáng kiến và hành động.",
+                "en": "Highlights friction or Haste or stalled focus around initiative, energy, and action."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Chuyển động nhanh, mài giũa kỷ luật vào đam mê, sáng kiến và hành động như thế nào trong tuần này?",
+                "en": "How can you bring Momentum, disciplined practice, mastery into initiative, energy, and action this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w08.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/w08.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_WANDS_08.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_WANDS_09",
+            "arcana": "MINOR",
+            "suit": "WANDS",
+            "number": 9,
+            "element": "Fire",
+            "astrology_correspondence": "Fire",
+            "name_i18n": {
+                "vi": "Nine of Wands (9 Gậy)",
+                "en": "Nine of Wands"
+            },
+            "keywords_upright": {
+                "vi": "Gần chạm đích, tự chủ, chín muồi",
+                "en": "Near completion, resilience, maturity"
+            },
+            "keywords_reversed": {
+                "vi": "Áp lực phút chót, cần giữ sức bền",
+                "en": "Last-mile fatigue, protecting boundaries"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Gần chạm đích, tự chủ, chín muồi trong lĩnh vực đam mê, sáng kiến và hành động.",
+                "en": "Reflects Near completion, resilience, maturity in the domain of initiative, energy, and action."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Áp lực phút chót, cần giữ sức bền liên quan tới đam mê, sáng kiến và hành động.",
+                "en": "Highlights friction or Last-mile fatigue, protecting boundaries around initiative, energy, and action."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Gần chạm đích, tự chủ, chín muồi vào đam mê, sáng kiến và hành động như thế nào trong tuần này?",
+                "en": "How can you bring Near completion, resilience, maturity into initiative, energy, and action this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w09.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/w09.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_WANDS_09.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_WANDS_10",
+            "arcana": "MINOR",
+            "suit": "WANDS",
+            "number": 10,
+            "element": "Fire",
+            "astrology_correspondence": "Fire",
+            "name_i18n": {
+                "vi": "Ten of Wands (10 Gậy)",
+                "en": "Ten of Wands"
+            },
+            "keywords_upright": {
+                "vi": "Đỉnh chu kỳ, tổng kết, gánh vác trọn vẹn",
+                "en": "Culmination, completion, full responsibility"
+            },
+            "keywords_reversed": {
+                "vi": "Quá tải trách nhiệm, cần chia sẻ bớt",
+                "en": "Overload, delegating weight"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Đỉnh chu kỳ, tổng kết, gánh vác trọn vẹn trong lĩnh vực đam mê, sáng kiến và hành động.",
+                "en": "Reflects Culmination, completion, full responsibility in the domain of initiative, energy, and action."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Quá tải trách nhiệm, cần chia sẻ bớt liên quan tới đam mê, sáng kiến và hành động.",
+                "en": "Highlights friction or Overload, delegating weight around initiative, energy, and action."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Đỉnh chu kỳ, tổng kết, gánh vác trọn vẹn vào đam mê, sáng kiến và hành động như thế nào trong tuần này?",
+                "en": "How can you bring Culmination, completion, full responsibility into initiative, energy, and action this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w10.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/w10.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_WANDS_10.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_WANDS_11",
+            "arcana": "MINOR",
+            "suit": "WANDS",
+            "number": 11,
+            "element": "Fire",
+            "astrology_correspondence": "Fire",
+            "name_i18n": {
+                "vi": "Page of Wands (Tiểu Đồng Gậy)",
+                "en": "Page of Wands"
+            },
+            "keywords_upright": {
+                "vi": "Tò mò học hỏi, tin tức mới, khởi bước nhỏ",
+                "en": "Curiosity, learning mindset, fresh message"
+            },
+            "keywords_reversed": {
+                "vi": "Thiếu tập trung, ngại bắt đầu",
+                "en": "Restlessness, hesitation to learn"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Tò mò học hỏi, tin tức mới, khởi bước nhỏ trong lĩnh vực đam mê, sáng kiến và hành động.",
+                "en": "Reflects Curiosity, learning mindset, fresh message in the domain of initiative, energy, and action."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Thiếu tập trung, ngại bắt đầu liên quan tới đam mê, sáng kiến và hành động.",
+                "en": "Highlights friction or Restlessness, hesitation to learn around initiative, energy, and action."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Tò mò học hỏi, tin tức mới, khởi bước nhỏ vào đam mê, sáng kiến và hành động như thế nào trong tuần này?",
+                "en": "How can you bring Curiosity, learning mindset, fresh message into initiative, energy, and action this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w11.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/w11.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_WANDS_11.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_WANDS_12",
+            "arcana": "MINOR",
+            "suit": "WANDS",
+            "number": 12,
+            "element": "Fire",
+            "astrology_correspondence": "Fire",
+            "name_i18n": {
+                "vi": "Knight of Wands (Kỵ Sĩ Gậy)",
+                "en": "Knight of Wands"
+            },
+            "keywords_upright": {
+                "vi": "Xung lực hành động, theo đuổi mục tiêu",
+                "en": "Active pursuit, movement, commitment"
+            },
+            "keywords_reversed": {
+                "vi": "Hấp tấp hoặc thiếu nhất quán",
+                "en": "Impulsiveness or uneven pace"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Xung lực hành động, theo đuổi mục tiêu trong lĩnh vực đam mê, sáng kiến và hành động.",
+                "en": "Reflects Active pursuit, movement, commitment in the domain of initiative, energy, and action."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Hấp tấp hoặc thiếu nhất quán liên quan tới đam mê, sáng kiến và hành động.",
+                "en": "Highlights friction or Impulsiveness or uneven pace around initiative, energy, and action."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Xung lực hành động, theo đuổi mục tiêu vào đam mê, sáng kiến và hành động như thế nào trong tuần này?",
+                "en": "How can you bring Active pursuit, movement, commitment into initiative, energy, and action this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w12.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/w12.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_WANDS_12.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_WANDS_13",
+            "arcana": "MINOR",
+            "suit": "WANDS",
+            "number": 13,
+            "element": "Fire",
+            "astrology_correspondence": "Fire",
+            "name_i18n": {
+                "vi": "Queen of Wands (Hoàng Hậu Gậy)",
+                "en": "Queen of Wands"
+            },
+            "keywords_upright": {
+                "vi": "Chín muồi nội lực, thấu cảm và làm chủ",
+                "en": "Mature mastery, empathy, steady warmth"
+            },
+            "keywords_reversed": {
+                "vi": "Quá nhạy cảm hoặc tự thu mình",
+                "en": "Over-sensitivity or guardedness"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Chín muồi nội lực, thấu cảm và làm chủ trong lĩnh vực đam mê, sáng kiến và hành động.",
+                "en": "Reflects Mature mastery, empathy, steady warmth in the domain of initiative, energy, and action."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Quá nhạy cảm hoặc tự thu mình liên quan tới đam mê, sáng kiến và hành động.",
+                "en": "Highlights friction or Over-sensitivity or guardedness around initiative, energy, and action."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Chín muồi nội lực, thấu cảm và làm chủ vào đam mê, sáng kiến và hành động như thế nào trong tuần này?",
+                "en": "How can you bring Mature mastery, empathy, steady warmth into initiative, energy, and action this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w13.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/w13.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_WANDS_13.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_WANDS_14",
+            "arcana": "MINOR",
+            "suit": "WANDS",
+            "number": 14,
+            "element": "Fire",
+            "astrology_correspondence": "Fire",
+            "name_i18n": {
+                "vi": "King of Wands (Quốc Vương Gậy)",
+                "en": "King of Wands"
+            },
+            "keywords_upright": {
+                "vi": "Tầm nhìn lãnh đạo, bản lĩnh và quản trị",
+                "en": "Leadership, seasoned stewardship, clarity"
+            },
+            "keywords_reversed": {
+                "vi": "Cứng nhắc hoặc kiểm soát quá tay",
+                "en": "Rigidity or over-management"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Tầm nhìn lãnh đạo, bản lĩnh và quản trị trong lĩnh vực đam mê, sáng kiến và hành động.",
+                "en": "Reflects Leadership, seasoned stewardship, clarity in the domain of initiative, energy, and action."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Cứng nhắc hoặc kiểm soát quá tay liên quan tới đam mê, sáng kiến và hành động.",
+                "en": "Highlights friction or Rigidity or over-management around initiative, energy, and action."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Tầm nhìn lãnh đạo, bản lĩnh và quản trị vào đam mê, sáng kiến và hành động như thế nào trong tuần này?",
+                "en": "How can you bring Leadership, seasoned stewardship, clarity into initiative, energy, and action this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/w14.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/w14.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_WANDS_14.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_CUPS_01",
+            "arcana": "MINOR",
+            "suit": "CUPS",
+            "number": 1,
+            "element": "Water",
+            "astrology_correspondence": "Water",
+            "name_i18n": {
+                "vi": "Ace of Cups (Át Cốc)",
+                "en": "Ace of Cups"
+            },
+            "keywords_upright": {
+                "vi": "Khởi nguồn tinh khiết, cơ hội mới",
+                "en": "Pure spark, fresh opening"
+            },
+            "keywords_reversed": {
+                "vi": "Chậm khởi động, chưa rõ hướng",
+                "en": "Delayed start, unclear focus"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Khởi nguồn tinh khiết, cơ hội mới trong lĩnh vực cảm xúc, kết nối và trực giác.",
+                "en": "Reflects Pure spark, fresh opening in the domain of emotion, connection, and intuition."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Chậm khởi động, chưa rõ hướng liên quan tới cảm xúc, kết nối và trực giác.",
+                "en": "Highlights friction or Delayed start, unclear focus around emotion, connection, and intuition."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Khởi nguồn tinh khiết, cơ hội mới vào cảm xúc, kết nối và trực giác như thế nào trong tuần này?",
+                "en": "How can you bring Pure spark, fresh opening into emotion, connection, and intuition this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c01.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/c01.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_CUPS_01.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_CUPS_02",
+            "arcana": "MINOR",
+            "suit": "CUPS",
+            "number": 2,
+            "element": "Water",
+            "astrology_correspondence": "Water",
+            "name_i18n": {
+                "vi": "Two of Cups (2 Cốc)",
+                "en": "Two of Cups"
+            },
+            "keywords_upright": {
+                "vi": "Cân nhắc lựa chọn, lập kế hoạch",
+                "en": "Planning, weighing options"
+            },
+            "keywords_reversed": {
+                "vi": "Do dự, thiếu cam kết",
+                "en": "Indecision, hesitation"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Cân nhắc lựa chọn, lập kế hoạch trong lĩnh vực cảm xúc, kết nối và trực giác.",
+                "en": "Reflects Planning, weighing options in the domain of emotion, connection, and intuition."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Do dự, thiếu cam kết liên quan tới cảm xúc, kết nối và trực giác.",
+                "en": "Highlights friction or Indecision, hesitation around emotion, connection, and intuition."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Cân nhắc lựa chọn, lập kế hoạch vào cảm xúc, kết nối và trực giác như thế nào trong tuần này?",
+                "en": "How can you bring Planning, weighing options into emotion, connection, and intuition this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c02.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/c02.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_CUPS_02.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_CUPS_03",
+            "arcana": "MINOR",
+            "suit": "CUPS",
+            "number": 3,
+            "element": "Water",
+            "astrology_correspondence": "Water",
+            "name_i18n": {
+                "vi": "Three of Cups (3 Cốc)",
+                "en": "Three of Cups"
+            },
+            "keywords_upright": {
+                "vi": "Mở rộng, hợp tác, tín hiệu tiến triển",
+                "en": "Expansion, collaboration, early progress"
+            },
+            "keywords_reversed": {
+                "vi": "Chậm tiến độ, cần chỉnh phối hợp",
+                "en": "Delays, coordination friction"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Mở rộng, hợp tác, tín hiệu tiến triển trong lĩnh vực cảm xúc, kết nối và trực giác.",
+                "en": "Reflects Expansion, collaboration, early progress in the domain of emotion, connection, and intuition."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Chậm tiến độ, cần chỉnh phối hợp liên quan tới cảm xúc, kết nối và trực giác.",
+                "en": "Highlights friction or Delays, coordination friction around emotion, connection, and intuition."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Mở rộng, hợp tác, tín hiệu tiến triển vào cảm xúc, kết nối và trực giác như thế nào trong tuần này?",
+                "en": "How can you bring Expansion, collaboration, early progress into emotion, connection, and intuition this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c03.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/c03.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_CUPS_03.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_CUPS_04",
+            "arcana": "MINOR",
+            "suit": "CUPS",
+            "number": 4,
+            "element": "Water",
+            "astrology_correspondence": "Water",
+            "name_i18n": {
+                "vi": "Four of Cups (4 Cốc)",
+                "en": "Four of Cups"
+            },
+            "keywords_upright": {
+                "vi": "Ổn định, nghỉ ngơi, củng cố nền tảng",
+                "en": "Stability, rest, consolidation"
+            },
+            "keywords_reversed": {
+                "vi": "Trì trệ, quá an toàn",
+                "en": "Stagnation, over-caution"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Ổn định, nghỉ ngơi, củng cố nền tảng trong lĩnh vực cảm xúc, kết nối và trực giác.",
+                "en": "Reflects Stability, rest, consolidation in the domain of emotion, connection, and intuition."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Trì trệ, quá an toàn liên quan tới cảm xúc, kết nối và trực giác.",
+                "en": "Highlights friction or Stagnation, over-caution around emotion, connection, and intuition."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Ổn định, nghỉ ngơi, củng cố nền tảng vào cảm xúc, kết nối và trực giác như thế nào trong tuần này?",
+                "en": "How can you bring Stability, rest, consolidation into emotion, connection, and intuition this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c04.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/c04.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_CUPS_04.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_CUPS_05",
+            "arcana": "MINOR",
+            "suit": "CUPS",
+            "number": 5,
+            "element": "Water",
+            "astrology_correspondence": "Water",
+            "name_i18n": {
+                "vi": "Five of Cups (5 Cốc)",
+                "en": "Five of Cups"
+            },
+            "keywords_upright": {
+                "vi": "Cọ xát, thử thách, học từ khác biệt",
+                "en": "Friction, challenge, learning through tension"
+            },
+            "keywords_reversed": {
+                "vi": "Tránh né xung đột hoặc vượt qua căng thẳng",
+                "en": "Avoiding conflict or moving past tension"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Cọ xát, thử thách, học từ khác biệt trong lĩnh vực cảm xúc, kết nối và trực giác.",
+                "en": "Reflects Friction, challenge, learning through tension in the domain of emotion, connection, and intuition."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Tránh né xung đột hoặc vượt qua căng thẳng liên quan tới cảm xúc, kết nối và trực giác.",
+                "en": "Highlights friction or Avoiding conflict or moving past tension around emotion, connection, and intuition."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Cọ xát, thử thách, học từ khác biệt vào cảm xúc, kết nối và trực giác như thế nào trong tuần này?",
+                "en": "How can you bring Friction, challenge, learning through tension into emotion, connection, and intuition this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c05.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/c05.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_CUPS_05.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_CUPS_06",
+            "arcana": "MINOR",
+            "suit": "CUPS",
+            "number": 6,
+            "element": "Water",
+            "astrology_correspondence": "Water",
+            "name_i18n": {
+                "vi": "Six of Cups (6 Cốc)",
+                "en": "Six of Cups"
+            },
+            "keywords_upright": {
+                "vi": "Hài hòa, ghi nhận, dòng chảy thuận lợi",
+                "en": "Harmony, recognition, constructive flow"
+            },
+            "keywords_reversed": {
+                "vi": "Kỳ vọng lệch nhịp, cần tự định giá",
+                "en": "Imbalanced expectations, self-validation"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Hài hòa, ghi nhận, dòng chảy thuận lợi trong lĩnh vực cảm xúc, kết nối và trực giác.",
+                "en": "Reflects Harmony, recognition, constructive flow in the domain of emotion, connection, and intuition."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Kỳ vọng lệch nhịp, cần tự định giá liên quan tới cảm xúc, kết nối và trực giác.",
+                "en": "Highlights friction or Imbalanced expectations, self-validation around emotion, connection, and intuition."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Hài hòa, ghi nhận, dòng chảy thuận lợi vào cảm xúc, kết nối và trực giác như thế nào trong tuần này?",
+                "en": "How can you bring Harmony, recognition, constructive flow into emotion, connection, and intuition this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c06.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/c06.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_CUPS_06.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_CUPS_07",
+            "arcana": "MINOR",
+            "suit": "CUPS",
+            "number": 7,
+            "element": "Water",
+            "astrology_correspondence": "Water",
+            "name_i18n": {
+                "vi": "Seven of Cups (7 Cốc)",
+                "en": "Seven of Cups"
+            },
+            "keywords_upright": {
+                "vi": "Kiên định, đánh giá chiến lược, bền bỉ",
+                "en": "Perseverance, strategy, steady stance"
+            },
+            "keywords_reversed": {
+                "vi": "Mệt mỏi, cần rà soát lại cách làm",
+                "en": "Fatigue, reassessing approach"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Kiên định, đánh giá chiến lược, bền bỉ trong lĩnh vực cảm xúc, kết nối và trực giác.",
+                "en": "Reflects Perseverance, strategy, steady stance in the domain of emotion, connection, and intuition."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Mệt mỏi, cần rà soát lại cách làm liên quan tới cảm xúc, kết nối và trực giác.",
+                "en": "Highlights friction or Fatigue, reassessing approach around emotion, connection, and intuition."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Kiên định, đánh giá chiến lược, bền bỉ vào cảm xúc, kết nối và trực giác như thế nào trong tuần này?",
+                "en": "How can you bring Perseverance, strategy, steady stance into emotion, connection, and intuition this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c07.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/c07.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_CUPS_07.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_CUPS_08",
+            "arcana": "MINOR",
+            "suit": "CUPS",
+            "number": 8,
+            "element": "Water",
+            "astrology_correspondence": "Water",
+            "name_i18n": {
+                "vi": "Eight of Cups (8 Cốc)",
+                "en": "Eight of Cups"
+            },
+            "keywords_upright": {
+                "vi": "Chuyển động nhanh, mài giũa kỷ luật",
+                "en": "Momentum, disciplined practice, mastery"
+            },
+            "keywords_reversed": {
+                "vi": "Vội vàng hoặc chững lại vì quá tải",
+                "en": "Haste or stalled focus"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Chuyển động nhanh, mài giũa kỷ luật trong lĩnh vực cảm xúc, kết nối và trực giác.",
+                "en": "Reflects Momentum, disciplined practice, mastery in the domain of emotion, connection, and intuition."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Vội vàng hoặc chững lại vì quá tải liên quan tới cảm xúc, kết nối và trực giác.",
+                "en": "Highlights friction or Haste or stalled focus around emotion, connection, and intuition."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Chuyển động nhanh, mài giũa kỷ luật vào cảm xúc, kết nối và trực giác như thế nào trong tuần này?",
+                "en": "How can you bring Momentum, disciplined practice, mastery into emotion, connection, and intuition this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c08.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/c08.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_CUPS_08.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_CUPS_09",
+            "arcana": "MINOR",
+            "suit": "CUPS",
+            "number": 9,
+            "element": "Water",
+            "astrology_correspondence": "Water",
+            "name_i18n": {
+                "vi": "Nine of Cups (9 Cốc)",
+                "en": "Nine of Cups"
+            },
+            "keywords_upright": {
+                "vi": "Gần chạm đích, tự chủ, chín muồi",
+                "en": "Near completion, resilience, maturity"
+            },
+            "keywords_reversed": {
+                "vi": "Áp lực phút chót, cần giữ sức bền",
+                "en": "Last-mile fatigue, protecting boundaries"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Gần chạm đích, tự chủ, chín muồi trong lĩnh vực cảm xúc, kết nối và trực giác.",
+                "en": "Reflects Near completion, resilience, maturity in the domain of emotion, connection, and intuition."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Áp lực phút chót, cần giữ sức bền liên quan tới cảm xúc, kết nối và trực giác.",
+                "en": "Highlights friction or Last-mile fatigue, protecting boundaries around emotion, connection, and intuition."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Gần chạm đích, tự chủ, chín muồi vào cảm xúc, kết nối và trực giác như thế nào trong tuần này?",
+                "en": "How can you bring Near completion, resilience, maturity into emotion, connection, and intuition this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c09.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/c09.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_CUPS_09.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_CUPS_10",
+            "arcana": "MINOR",
+            "suit": "CUPS",
+            "number": 10,
+            "element": "Water",
+            "astrology_correspondence": "Water",
+            "name_i18n": {
+                "vi": "Ten of Cups (10 Cốc)",
+                "en": "Ten of Cups"
+            },
+            "keywords_upright": {
+                "vi": "Đỉnh chu kỳ, tổng kết, gánh vác trọn vẹn",
+                "en": "Culmination, completion, full responsibility"
+            },
+            "keywords_reversed": {
+                "vi": "Quá tải trách nhiệm, cần chia sẻ bớt",
+                "en": "Overload, delegating weight"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Đỉnh chu kỳ, tổng kết, gánh vác trọn vẹn trong lĩnh vực cảm xúc, kết nối và trực giác.",
+                "en": "Reflects Culmination, completion, full responsibility in the domain of emotion, connection, and intuition."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Quá tải trách nhiệm, cần chia sẻ bớt liên quan tới cảm xúc, kết nối và trực giác.",
+                "en": "Highlights friction or Overload, delegating weight around emotion, connection, and intuition."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Đỉnh chu kỳ, tổng kết, gánh vác trọn vẹn vào cảm xúc, kết nối và trực giác như thế nào trong tuần này?",
+                "en": "How can you bring Culmination, completion, full responsibility into emotion, connection, and intuition this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c10.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/c10.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_CUPS_10.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_CUPS_11",
+            "arcana": "MINOR",
+            "suit": "CUPS",
+            "number": 11,
+            "element": "Water",
+            "astrology_correspondence": "Water",
+            "name_i18n": {
+                "vi": "Page of Cups (Tiểu Đồng Cốc)",
+                "en": "Page of Cups"
+            },
+            "keywords_upright": {
+                "vi": "Tò mò học hỏi, tin tức mới, khởi bước nhỏ",
+                "en": "Curiosity, learning mindset, fresh message"
+            },
+            "keywords_reversed": {
+                "vi": "Thiếu tập trung, ngại bắt đầu",
+                "en": "Restlessness, hesitation to learn"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Tò mò học hỏi, tin tức mới, khởi bước nhỏ trong lĩnh vực cảm xúc, kết nối và trực giác.",
+                "en": "Reflects Curiosity, learning mindset, fresh message in the domain of emotion, connection, and intuition."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Thiếu tập trung, ngại bắt đầu liên quan tới cảm xúc, kết nối và trực giác.",
+                "en": "Highlights friction or Restlessness, hesitation to learn around emotion, connection, and intuition."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Tò mò học hỏi, tin tức mới, khởi bước nhỏ vào cảm xúc, kết nối và trực giác như thế nào trong tuần này?",
+                "en": "How can you bring Curiosity, learning mindset, fresh message into emotion, connection, and intuition this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c11.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/c11.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_CUPS_11.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_CUPS_12",
+            "arcana": "MINOR",
+            "suit": "CUPS",
+            "number": 12,
+            "element": "Water",
+            "astrology_correspondence": "Water",
+            "name_i18n": {
+                "vi": "Knight of Cups (Kỵ Sĩ Cốc)",
+                "en": "Knight of Cups"
+            },
+            "keywords_upright": {
+                "vi": "Xung lực hành động, theo đuổi mục tiêu",
+                "en": "Active pursuit, movement, commitment"
+            },
+            "keywords_reversed": {
+                "vi": "Hấp tấp hoặc thiếu nhất quán",
+                "en": "Impulsiveness or uneven pace"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Xung lực hành động, theo đuổi mục tiêu trong lĩnh vực cảm xúc, kết nối và trực giác.",
+                "en": "Reflects Active pursuit, movement, commitment in the domain of emotion, connection, and intuition."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Hấp tấp hoặc thiếu nhất quán liên quan tới cảm xúc, kết nối và trực giác.",
+                "en": "Highlights friction or Impulsiveness or uneven pace around emotion, connection, and intuition."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Xung lực hành động, theo đuổi mục tiêu vào cảm xúc, kết nối và trực giác như thế nào trong tuần này?",
+                "en": "How can you bring Active pursuit, movement, commitment into emotion, connection, and intuition this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c12.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/c12.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_CUPS_12.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_CUPS_13",
+            "arcana": "MINOR",
+            "suit": "CUPS",
+            "number": 13,
+            "element": "Water",
+            "astrology_correspondence": "Water",
+            "name_i18n": {
+                "vi": "Queen of Cups (Hoàng Hậu Cốc)",
+                "en": "Queen of Cups"
+            },
+            "keywords_upright": {
+                "vi": "Chín muồi nội lực, thấu cảm và làm chủ",
+                "en": "Mature mastery, empathy, steady warmth"
+            },
+            "keywords_reversed": {
+                "vi": "Quá nhạy cảm hoặc tự thu mình",
+                "en": "Over-sensitivity or guardedness"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Chín muồi nội lực, thấu cảm và làm chủ trong lĩnh vực cảm xúc, kết nối và trực giác.",
+                "en": "Reflects Mature mastery, empathy, steady warmth in the domain of emotion, connection, and intuition."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Quá nhạy cảm hoặc tự thu mình liên quan tới cảm xúc, kết nối và trực giác.",
+                "en": "Highlights friction or Over-sensitivity or guardedness around emotion, connection, and intuition."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Chín muồi nội lực, thấu cảm và làm chủ vào cảm xúc, kết nối và trực giác như thế nào trong tuần này?",
+                "en": "How can you bring Mature mastery, empathy, steady warmth into emotion, connection, and intuition this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c13.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/c13.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_CUPS_13.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_CUPS_14",
+            "arcana": "MINOR",
+            "suit": "CUPS",
+            "number": 14,
+            "element": "Water",
+            "astrology_correspondence": "Water",
+            "name_i18n": {
+                "vi": "King of Cups (Quốc Vương Cốc)",
+                "en": "King of Cups"
+            },
+            "keywords_upright": {
+                "vi": "Tầm nhìn lãnh đạo, bản lĩnh và quản trị",
+                "en": "Leadership, seasoned stewardship, clarity"
+            },
+            "keywords_reversed": {
+                "vi": "Cứng nhắc hoặc kiểm soát quá tay",
+                "en": "Rigidity or over-management"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Tầm nhìn lãnh đạo, bản lĩnh và quản trị trong lĩnh vực cảm xúc, kết nối và trực giác.",
+                "en": "Reflects Leadership, seasoned stewardship, clarity in the domain of emotion, connection, and intuition."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Cứng nhắc hoặc kiểm soát quá tay liên quan tới cảm xúc, kết nối và trực giác.",
+                "en": "Highlights friction or Rigidity or over-management around emotion, connection, and intuition."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Tầm nhìn lãnh đạo, bản lĩnh và quản trị vào cảm xúc, kết nối và trực giác như thế nào trong tuần này?",
+                "en": "How can you bring Leadership, seasoned stewardship, clarity into emotion, connection, and intuition this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/c14.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/c14.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_CUPS_14.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_SWORDS_01",
+            "arcana": "MINOR",
+            "suit": "SWORDS",
+            "number": 1,
+            "element": "Air",
+            "astrology_correspondence": "Air",
+            "name_i18n": {
+                "vi": "Ace of Swords (Át Kiếm)",
+                "en": "Ace of Swords"
+            },
+            "keywords_upright": {
+                "vi": "Khởi nguồn tinh khiết, cơ hội mới",
+                "en": "Pure spark, fresh opening"
+            },
+            "keywords_reversed": {
+                "vi": "Chậm khởi động, chưa rõ hướng",
+                "en": "Delayed start, unclear focus"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Khởi nguồn tinh khiết, cơ hội mới trong lĩnh vực tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Reflects Pure spark, fresh opening in the domain of clarity, thought, and communication."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Chậm khởi động, chưa rõ hướng liên quan tới tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Highlights friction or Delayed start, unclear focus around clarity, thought, and communication."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Khởi nguồn tinh khiết, cơ hội mới vào tư duy, giao tiếp và sự sáng rõ như thế nào trong tuần này?",
+                "en": "How can you bring Pure spark, fresh opening into clarity, thought, and communication this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s01.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/s01.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_SWORDS_01.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_SWORDS_02",
+            "arcana": "MINOR",
+            "suit": "SWORDS",
+            "number": 2,
+            "element": "Air",
+            "astrology_correspondence": "Air",
+            "name_i18n": {
+                "vi": "Two of Swords (2 Kiếm)",
+                "en": "Two of Swords"
+            },
+            "keywords_upright": {
+                "vi": "Cân nhắc lựa chọn, lập kế hoạch",
+                "en": "Planning, weighing options"
+            },
+            "keywords_reversed": {
+                "vi": "Do dự, thiếu cam kết",
+                "en": "Indecision, hesitation"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Cân nhắc lựa chọn, lập kế hoạch trong lĩnh vực tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Reflects Planning, weighing options in the domain of clarity, thought, and communication."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Do dự, thiếu cam kết liên quan tới tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Highlights friction or Indecision, hesitation around clarity, thought, and communication."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Cân nhắc lựa chọn, lập kế hoạch vào tư duy, giao tiếp và sự sáng rõ như thế nào trong tuần này?",
+                "en": "How can you bring Planning, weighing options into clarity, thought, and communication this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s02.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/s02.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_SWORDS_02.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_SWORDS_03",
+            "arcana": "MINOR",
+            "suit": "SWORDS",
+            "number": 3,
+            "element": "Air",
+            "astrology_correspondence": "Air",
+            "name_i18n": {
+                "vi": "Three of Swords (3 Kiếm)",
+                "en": "Three of Swords"
+            },
+            "keywords_upright": {
+                "vi": "Mở rộng, hợp tác, tín hiệu tiến triển",
+                "en": "Expansion, collaboration, early progress"
+            },
+            "keywords_reversed": {
+                "vi": "Chậm tiến độ, cần chỉnh phối hợp",
+                "en": "Delays, coordination friction"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Mở rộng, hợp tác, tín hiệu tiến triển trong lĩnh vực tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Reflects Expansion, collaboration, early progress in the domain of clarity, thought, and communication."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Chậm tiến độ, cần chỉnh phối hợp liên quan tới tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Highlights friction or Delays, coordination friction around clarity, thought, and communication."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Mở rộng, hợp tác, tín hiệu tiến triển vào tư duy, giao tiếp và sự sáng rõ như thế nào trong tuần này?",
+                "en": "How can you bring Expansion, collaboration, early progress into clarity, thought, and communication this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s03.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/s03.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_SWORDS_03.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_SWORDS_04",
+            "arcana": "MINOR",
+            "suit": "SWORDS",
+            "number": 4,
+            "element": "Air",
+            "astrology_correspondence": "Air",
+            "name_i18n": {
+                "vi": "Four of Swords (4 Kiếm)",
+                "en": "Four of Swords"
+            },
+            "keywords_upright": {
+                "vi": "Ổn định, nghỉ ngơi, củng cố nền tảng",
+                "en": "Stability, rest, consolidation"
+            },
+            "keywords_reversed": {
+                "vi": "Trì trệ, quá an toàn",
+                "en": "Stagnation, over-caution"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Ổn định, nghỉ ngơi, củng cố nền tảng trong lĩnh vực tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Reflects Stability, rest, consolidation in the domain of clarity, thought, and communication."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Trì trệ, quá an toàn liên quan tới tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Highlights friction or Stagnation, over-caution around clarity, thought, and communication."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Ổn định, nghỉ ngơi, củng cố nền tảng vào tư duy, giao tiếp và sự sáng rõ như thế nào trong tuần này?",
+                "en": "How can you bring Stability, rest, consolidation into clarity, thought, and communication this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s04.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/s04.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_SWORDS_04.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_SWORDS_05",
+            "arcana": "MINOR",
+            "suit": "SWORDS",
+            "number": 5,
+            "element": "Air",
+            "astrology_correspondence": "Air",
+            "name_i18n": {
+                "vi": "Five of Swords (5 Kiếm)",
+                "en": "Five of Swords"
+            },
+            "keywords_upright": {
+                "vi": "Cọ xát, thử thách, học từ khác biệt",
+                "en": "Friction, challenge, learning through tension"
+            },
+            "keywords_reversed": {
+                "vi": "Tránh né xung đột hoặc vượt qua căng thẳng",
+                "en": "Avoiding conflict or moving past tension"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Cọ xát, thử thách, học từ khác biệt trong lĩnh vực tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Reflects Friction, challenge, learning through tension in the domain of clarity, thought, and communication."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Tránh né xung đột hoặc vượt qua căng thẳng liên quan tới tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Highlights friction or Avoiding conflict or moving past tension around clarity, thought, and communication."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Cọ xát, thử thách, học từ khác biệt vào tư duy, giao tiếp và sự sáng rõ như thế nào trong tuần này?",
+                "en": "How can you bring Friction, challenge, learning through tension into clarity, thought, and communication this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s05.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/s05.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_SWORDS_05.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_SWORDS_06",
+            "arcana": "MINOR",
+            "suit": "SWORDS",
+            "number": 6,
+            "element": "Air",
+            "astrology_correspondence": "Air",
+            "name_i18n": {
+                "vi": "Six of Swords (6 Kiếm)",
+                "en": "Six of Swords"
+            },
+            "keywords_upright": {
+                "vi": "Hài hòa, ghi nhận, dòng chảy thuận lợi",
+                "en": "Harmony, recognition, constructive flow"
+            },
+            "keywords_reversed": {
+                "vi": "Kỳ vọng lệch nhịp, cần tự định giá",
+                "en": "Imbalanced expectations, self-validation"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Hài hòa, ghi nhận, dòng chảy thuận lợi trong lĩnh vực tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Reflects Harmony, recognition, constructive flow in the domain of clarity, thought, and communication."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Kỳ vọng lệch nhịp, cần tự định giá liên quan tới tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Highlights friction or Imbalanced expectations, self-validation around clarity, thought, and communication."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Hài hòa, ghi nhận, dòng chảy thuận lợi vào tư duy, giao tiếp và sự sáng rõ như thế nào trong tuần này?",
+                "en": "How can you bring Harmony, recognition, constructive flow into clarity, thought, and communication this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s06.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/s06.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_SWORDS_06.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_SWORDS_07",
+            "arcana": "MINOR",
+            "suit": "SWORDS",
+            "number": 7,
+            "element": "Air",
+            "astrology_correspondence": "Air",
+            "name_i18n": {
+                "vi": "Seven of Swords (7 Kiếm)",
+                "en": "Seven of Swords"
+            },
+            "keywords_upright": {
+                "vi": "Kiên định, đánh giá chiến lược, bền bỉ",
+                "en": "Perseverance, strategy, steady stance"
+            },
+            "keywords_reversed": {
+                "vi": "Mệt mỏi, cần rà soát lại cách làm",
+                "en": "Fatigue, reassessing approach"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Kiên định, đánh giá chiến lược, bền bỉ trong lĩnh vực tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Reflects Perseverance, strategy, steady stance in the domain of clarity, thought, and communication."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Mệt mỏi, cần rà soát lại cách làm liên quan tới tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Highlights friction or Fatigue, reassessing approach around clarity, thought, and communication."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Kiên định, đánh giá chiến lược, bền bỉ vào tư duy, giao tiếp và sự sáng rõ như thế nào trong tuần này?",
+                "en": "How can you bring Perseverance, strategy, steady stance into clarity, thought, and communication this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s07.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/s07.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_SWORDS_07.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_SWORDS_08",
+            "arcana": "MINOR",
+            "suit": "SWORDS",
+            "number": 8,
+            "element": "Air",
+            "astrology_correspondence": "Air",
+            "name_i18n": {
+                "vi": "Eight of Swords (8 Kiếm)",
+                "en": "Eight of Swords"
+            },
+            "keywords_upright": {
+                "vi": "Chuyển động nhanh, mài giũa kỷ luật",
+                "en": "Momentum, disciplined practice, mastery"
+            },
+            "keywords_reversed": {
+                "vi": "Vội vàng hoặc chững lại vì quá tải",
+                "en": "Haste or stalled focus"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Chuyển động nhanh, mài giũa kỷ luật trong lĩnh vực tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Reflects Momentum, disciplined practice, mastery in the domain of clarity, thought, and communication."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Vội vàng hoặc chững lại vì quá tải liên quan tới tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Highlights friction or Haste or stalled focus around clarity, thought, and communication."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Chuyển động nhanh, mài giũa kỷ luật vào tư duy, giao tiếp và sự sáng rõ như thế nào trong tuần này?",
+                "en": "How can you bring Momentum, disciplined practice, mastery into clarity, thought, and communication this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s08.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/s08.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_SWORDS_08.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_SWORDS_09",
+            "arcana": "MINOR",
+            "suit": "SWORDS",
+            "number": 9,
+            "element": "Air",
+            "astrology_correspondence": "Air",
+            "name_i18n": {
+                "vi": "Nine of Swords (9 Kiếm)",
+                "en": "Nine of Swords"
+            },
+            "keywords_upright": {
+                "vi": "Gần chạm đích, tự chủ, chín muồi",
+                "en": "Near completion, resilience, maturity"
+            },
+            "keywords_reversed": {
+                "vi": "Áp lực phút chót, cần giữ sức bền",
+                "en": "Last-mile fatigue, protecting boundaries"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Gần chạm đích, tự chủ, chín muồi trong lĩnh vực tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Reflects Near completion, resilience, maturity in the domain of clarity, thought, and communication."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Áp lực phút chót, cần giữ sức bền liên quan tới tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Highlights friction or Last-mile fatigue, protecting boundaries around clarity, thought, and communication."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Gần chạm đích, tự chủ, chín muồi vào tư duy, giao tiếp và sự sáng rõ như thế nào trong tuần này?",
+                "en": "How can you bring Near completion, resilience, maturity into clarity, thought, and communication this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s09.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/s09.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_SWORDS_09.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_SWORDS_10",
+            "arcana": "MINOR",
+            "suit": "SWORDS",
+            "number": 10,
+            "element": "Air",
+            "astrology_correspondence": "Air",
+            "name_i18n": {
+                "vi": "Ten of Swords (10 Kiếm)",
+                "en": "Ten of Swords"
+            },
+            "keywords_upright": {
+                "vi": "Đỉnh chu kỳ, tổng kết, gánh vác trọn vẹn",
+                "en": "Culmination, completion, full responsibility"
+            },
+            "keywords_reversed": {
+                "vi": "Quá tải trách nhiệm, cần chia sẻ bớt",
+                "en": "Overload, delegating weight"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Đỉnh chu kỳ, tổng kết, gánh vác trọn vẹn trong lĩnh vực tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Reflects Culmination, completion, full responsibility in the domain of clarity, thought, and communication."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Quá tải trách nhiệm, cần chia sẻ bớt liên quan tới tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Highlights friction or Overload, delegating weight around clarity, thought, and communication."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Đỉnh chu kỳ, tổng kết, gánh vác trọn vẹn vào tư duy, giao tiếp và sự sáng rõ như thế nào trong tuần này?",
+                "en": "How can you bring Culmination, completion, full responsibility into clarity, thought, and communication this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s10.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/s10.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_SWORDS_10.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_SWORDS_11",
+            "arcana": "MINOR",
+            "suit": "SWORDS",
+            "number": 11,
+            "element": "Air",
+            "astrology_correspondence": "Air",
+            "name_i18n": {
+                "vi": "Page of Swords (Tiểu Đồng Kiếm)",
+                "en": "Page of Swords"
+            },
+            "keywords_upright": {
+                "vi": "Tò mò học hỏi, tin tức mới, khởi bước nhỏ",
+                "en": "Curiosity, learning mindset, fresh message"
+            },
+            "keywords_reversed": {
+                "vi": "Thiếu tập trung, ngại bắt đầu",
+                "en": "Restlessness, hesitation to learn"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Tò mò học hỏi, tin tức mới, khởi bước nhỏ trong lĩnh vực tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Reflects Curiosity, learning mindset, fresh message in the domain of clarity, thought, and communication."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Thiếu tập trung, ngại bắt đầu liên quan tới tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Highlights friction or Restlessness, hesitation to learn around clarity, thought, and communication."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Tò mò học hỏi, tin tức mới, khởi bước nhỏ vào tư duy, giao tiếp và sự sáng rõ như thế nào trong tuần này?",
+                "en": "How can you bring Curiosity, learning mindset, fresh message into clarity, thought, and communication this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s11.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/s11.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_SWORDS_11.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_SWORDS_12",
+            "arcana": "MINOR",
+            "suit": "SWORDS",
+            "number": 12,
+            "element": "Air",
+            "astrology_correspondence": "Air",
+            "name_i18n": {
+                "vi": "Knight of Swords (Kỵ Sĩ Kiếm)",
+                "en": "Knight of Swords"
+            },
+            "keywords_upright": {
+                "vi": "Xung lực hành động, theo đuổi mục tiêu",
+                "en": "Active pursuit, movement, commitment"
+            },
+            "keywords_reversed": {
+                "vi": "Hấp tấp hoặc thiếu nhất quán",
+                "en": "Impulsiveness or uneven pace"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Xung lực hành động, theo đuổi mục tiêu trong lĩnh vực tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Reflects Active pursuit, movement, commitment in the domain of clarity, thought, and communication."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Hấp tấp hoặc thiếu nhất quán liên quan tới tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Highlights friction or Impulsiveness or uneven pace around clarity, thought, and communication."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Xung lực hành động, theo đuổi mục tiêu vào tư duy, giao tiếp và sự sáng rõ như thế nào trong tuần này?",
+                "en": "How can you bring Active pursuit, movement, commitment into clarity, thought, and communication this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s12.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/s12.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_SWORDS_12.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_SWORDS_13",
+            "arcana": "MINOR",
+            "suit": "SWORDS",
+            "number": 13,
+            "element": "Air",
+            "astrology_correspondence": "Air",
+            "name_i18n": {
+                "vi": "Queen of Swords (Hoàng Hậu Kiếm)",
+                "en": "Queen of Swords"
+            },
+            "keywords_upright": {
+                "vi": "Chín muồi nội lực, thấu cảm và làm chủ",
+                "en": "Mature mastery, empathy, steady warmth"
+            },
+            "keywords_reversed": {
+                "vi": "Quá nhạy cảm hoặc tự thu mình",
+                "en": "Over-sensitivity or guardedness"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Chín muồi nội lực, thấu cảm và làm chủ trong lĩnh vực tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Reflects Mature mastery, empathy, steady warmth in the domain of clarity, thought, and communication."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Quá nhạy cảm hoặc tự thu mình liên quan tới tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Highlights friction or Over-sensitivity or guardedness around clarity, thought, and communication."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Chín muồi nội lực, thấu cảm và làm chủ vào tư duy, giao tiếp và sự sáng rõ như thế nào trong tuần này?",
+                "en": "How can you bring Mature mastery, empathy, steady warmth into clarity, thought, and communication this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s13.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/s13.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_SWORDS_13.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_SWORDS_14",
+            "arcana": "MINOR",
+            "suit": "SWORDS",
+            "number": 14,
+            "element": "Air",
+            "astrology_correspondence": "Air",
+            "name_i18n": {
+                "vi": "King of Swords (Quốc Vương Kiếm)",
+                "en": "King of Swords"
+            },
+            "keywords_upright": {
+                "vi": "Tầm nhìn lãnh đạo, bản lĩnh và quản trị",
+                "en": "Leadership, seasoned stewardship, clarity"
+            },
+            "keywords_reversed": {
+                "vi": "Cứng nhắc hoặc kiểm soát quá tay",
+                "en": "Rigidity or over-management"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Tầm nhìn lãnh đạo, bản lĩnh và quản trị trong lĩnh vực tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Reflects Leadership, seasoned stewardship, clarity in the domain of clarity, thought, and communication."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Cứng nhắc hoặc kiểm soát quá tay liên quan tới tư duy, giao tiếp và sự sáng rõ.",
+                "en": "Highlights friction or Rigidity or over-management around clarity, thought, and communication."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Tầm nhìn lãnh đạo, bản lĩnh và quản trị vào tư duy, giao tiếp và sự sáng rõ như thế nào trong tuần này?",
+                "en": "How can you bring Leadership, seasoned stewardship, clarity into clarity, thought, and communication this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/s14.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/s14.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_SWORDS_14.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_PENTACLES_01",
+            "arcana": "MINOR",
+            "suit": "PENTACLES",
+            "number": 1,
+            "element": "Earth",
+            "astrology_correspondence": "Earth",
+            "name_i18n": {
+                "vi": "Ace of Pentacles (Át Tiền)",
+                "en": "Ace of Pentacles"
+            },
+            "keywords_upright": {
+                "vi": "Khởi nguồn tinh khiết, cơ hội mới",
+                "en": "Pure spark, fresh opening"
+            },
+            "keywords_reversed": {
+                "vi": "Chậm khởi động, chưa rõ hướng",
+                "en": "Delayed start, unclear focus"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Khởi nguồn tinh khiết, cơ hội mới trong lĩnh vực thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Reflects Pure spark, fresh opening in the domain of craft, practicality, and steady foundations."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Chậm khởi động, chưa rõ hướng liên quan tới thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Highlights friction or Delayed start, unclear focus around craft, practicality, and steady foundations."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Khởi nguồn tinh khiết, cơ hội mới vào thực tế, kỹ năng và nền tảng bền vững như thế nào trong tuần này?",
+                "en": "How can you bring Pure spark, fresh opening into craft, practicality, and steady foundations this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p01.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/p01.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_PENTACLES_01.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_PENTACLES_02",
+            "arcana": "MINOR",
+            "suit": "PENTACLES",
+            "number": 2,
+            "element": "Earth",
+            "astrology_correspondence": "Earth",
+            "name_i18n": {
+                "vi": "Two of Pentacles (2 Tiền)",
+                "en": "Two of Pentacles"
+            },
+            "keywords_upright": {
+                "vi": "Cân nhắc lựa chọn, lập kế hoạch",
+                "en": "Planning, weighing options"
+            },
+            "keywords_reversed": {
+                "vi": "Do dự, thiếu cam kết",
+                "en": "Indecision, hesitation"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Cân nhắc lựa chọn, lập kế hoạch trong lĩnh vực thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Reflects Planning, weighing options in the domain of craft, practicality, and steady foundations."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Do dự, thiếu cam kết liên quan tới thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Highlights friction or Indecision, hesitation around craft, practicality, and steady foundations."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Cân nhắc lựa chọn, lập kế hoạch vào thực tế, kỹ năng và nền tảng bền vững như thế nào trong tuần này?",
+                "en": "How can you bring Planning, weighing options into craft, practicality, and steady foundations this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p02.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/p02.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_PENTACLES_02.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_PENTACLES_03",
+            "arcana": "MINOR",
+            "suit": "PENTACLES",
+            "number": 3,
+            "element": "Earth",
+            "astrology_correspondence": "Earth",
+            "name_i18n": {
+                "vi": "Three of Pentacles (3 Tiền)",
+                "en": "Three of Pentacles"
+            },
+            "keywords_upright": {
+                "vi": "Mở rộng, hợp tác, tín hiệu tiến triển",
+                "en": "Expansion, collaboration, early progress"
+            },
+            "keywords_reversed": {
+                "vi": "Chậm tiến độ, cần chỉnh phối hợp",
+                "en": "Delays, coordination friction"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Mở rộng, hợp tác, tín hiệu tiến triển trong lĩnh vực thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Reflects Expansion, collaboration, early progress in the domain of craft, practicality, and steady foundations."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Chậm tiến độ, cần chỉnh phối hợp liên quan tới thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Highlights friction or Delays, coordination friction around craft, practicality, and steady foundations."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Mở rộng, hợp tác, tín hiệu tiến triển vào thực tế, kỹ năng và nền tảng bền vững như thế nào trong tuần này?",
+                "en": "How can you bring Expansion, collaboration, early progress into craft, practicality, and steady foundations this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p03.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/p03.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_PENTACLES_03.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_PENTACLES_04",
+            "arcana": "MINOR",
+            "suit": "PENTACLES",
+            "number": 4,
+            "element": "Earth",
+            "astrology_correspondence": "Earth",
+            "name_i18n": {
+                "vi": "Four of Pentacles (4 Tiền)",
+                "en": "Four of Pentacles"
+            },
+            "keywords_upright": {
+                "vi": "Ổn định, nghỉ ngơi, củng cố nền tảng",
+                "en": "Stability, rest, consolidation"
+            },
+            "keywords_reversed": {
+                "vi": "Trì trệ, quá an toàn",
+                "en": "Stagnation, over-caution"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Ổn định, nghỉ ngơi, củng cố nền tảng trong lĩnh vực thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Reflects Stability, rest, consolidation in the domain of craft, practicality, and steady foundations."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Trì trệ, quá an toàn liên quan tới thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Highlights friction or Stagnation, over-caution around craft, practicality, and steady foundations."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Ổn định, nghỉ ngơi, củng cố nền tảng vào thực tế, kỹ năng và nền tảng bền vững như thế nào trong tuần này?",
+                "en": "How can you bring Stability, rest, consolidation into craft, practicality, and steady foundations this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p04.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/p04.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_PENTACLES_04.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_PENTACLES_05",
+            "arcana": "MINOR",
+            "suit": "PENTACLES",
+            "number": 5,
+            "element": "Earth",
+            "astrology_correspondence": "Earth",
+            "name_i18n": {
+                "vi": "Five of Pentacles (5 Tiền)",
+                "en": "Five of Pentacles"
+            },
+            "keywords_upright": {
+                "vi": "Cọ xát, thử thách, học từ khác biệt",
+                "en": "Friction, challenge, learning through tension"
+            },
+            "keywords_reversed": {
+                "vi": "Tránh né xung đột hoặc vượt qua căng thẳng",
+                "en": "Avoiding conflict or moving past tension"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Cọ xát, thử thách, học từ khác biệt trong lĩnh vực thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Reflects Friction, challenge, learning through tension in the domain of craft, practicality, and steady foundations."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Tránh né xung đột hoặc vượt qua căng thẳng liên quan tới thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Highlights friction or Avoiding conflict or moving past tension around craft, practicality, and steady foundations."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Cọ xát, thử thách, học từ khác biệt vào thực tế, kỹ năng và nền tảng bền vững như thế nào trong tuần này?",
+                "en": "How can you bring Friction, challenge, learning through tension into craft, practicality, and steady foundations this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p05.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/p05.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_PENTACLES_05.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_PENTACLES_06",
+            "arcana": "MINOR",
+            "suit": "PENTACLES",
+            "number": 6,
+            "element": "Earth",
+            "astrology_correspondence": "Earth",
+            "name_i18n": {
+                "vi": "Six of Pentacles (6 Tiền)",
+                "en": "Six of Pentacles"
+            },
+            "keywords_upright": {
+                "vi": "Hài hòa, ghi nhận, dòng chảy thuận lợi",
+                "en": "Harmony, recognition, constructive flow"
+            },
+            "keywords_reversed": {
+                "vi": "Kỳ vọng lệch nhịp, cần tự định giá",
+                "en": "Imbalanced expectations, self-validation"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Hài hòa, ghi nhận, dòng chảy thuận lợi trong lĩnh vực thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Reflects Harmony, recognition, constructive flow in the domain of craft, practicality, and steady foundations."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Kỳ vọng lệch nhịp, cần tự định giá liên quan tới thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Highlights friction or Imbalanced expectations, self-validation around craft, practicality, and steady foundations."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Hài hòa, ghi nhận, dòng chảy thuận lợi vào thực tế, kỹ năng và nền tảng bền vững như thế nào trong tuần này?",
+                "en": "How can you bring Harmony, recognition, constructive flow into craft, practicality, and steady foundations this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p06.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/p06.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_PENTACLES_06.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_PENTACLES_07",
+            "arcana": "MINOR",
+            "suit": "PENTACLES",
+            "number": 7,
+            "element": "Earth",
+            "astrology_correspondence": "Earth",
+            "name_i18n": {
+                "vi": "Seven of Pentacles (7 Tiền)",
+                "en": "Seven of Pentacles"
+            },
+            "keywords_upright": {
+                "vi": "Kiên định, đánh giá chiến lược, bền bỉ",
+                "en": "Perseverance, strategy, steady stance"
+            },
+            "keywords_reversed": {
+                "vi": "Mệt mỏi, cần rà soát lại cách làm",
+                "en": "Fatigue, reassessing approach"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Kiên định, đánh giá chiến lược, bền bỉ trong lĩnh vực thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Reflects Perseverance, strategy, steady stance in the domain of craft, practicality, and steady foundations."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Mệt mỏi, cần rà soát lại cách làm liên quan tới thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Highlights friction or Fatigue, reassessing approach around craft, practicality, and steady foundations."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Kiên định, đánh giá chiến lược, bền bỉ vào thực tế, kỹ năng và nền tảng bền vững như thế nào trong tuần này?",
+                "en": "How can you bring Perseverance, strategy, steady stance into craft, practicality, and steady foundations this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p07.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/p07.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_PENTACLES_07.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_PENTACLES_08",
+            "arcana": "MINOR",
+            "suit": "PENTACLES",
+            "number": 8,
+            "element": "Earth",
+            "astrology_correspondence": "Earth",
+            "name_i18n": {
+                "vi": "Eight of Pentacles (8 Tiền)",
+                "en": "Eight of Pentacles"
+            },
+            "keywords_upright": {
+                "vi": "Chuyển động nhanh, mài giũa kỷ luật",
+                "en": "Momentum, disciplined practice, mastery"
+            },
+            "keywords_reversed": {
+                "vi": "Vội vàng hoặc chững lại vì quá tải",
+                "en": "Haste or stalled focus"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Chuyển động nhanh, mài giũa kỷ luật trong lĩnh vực thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Reflects Momentum, disciplined practice, mastery in the domain of craft, practicality, and steady foundations."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Vội vàng hoặc chững lại vì quá tải liên quan tới thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Highlights friction or Haste or stalled focus around craft, practicality, and steady foundations."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Chuyển động nhanh, mài giũa kỷ luật vào thực tế, kỹ năng và nền tảng bền vững như thế nào trong tuần này?",
+                "en": "How can you bring Momentum, disciplined practice, mastery into craft, practicality, and steady foundations this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p08.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/p08.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_PENTACLES_08.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_PENTACLES_09",
+            "arcana": "MINOR",
+            "suit": "PENTACLES",
+            "number": 9,
+            "element": "Earth",
+            "astrology_correspondence": "Earth",
+            "name_i18n": {
+                "vi": "Nine of Pentacles (9 Tiền)",
+                "en": "Nine of Pentacles"
+            },
+            "keywords_upright": {
+                "vi": "Gần chạm đích, tự chủ, chín muồi",
+                "en": "Near completion, resilience, maturity"
+            },
+            "keywords_reversed": {
+                "vi": "Áp lực phút chót, cần giữ sức bền",
+                "en": "Last-mile fatigue, protecting boundaries"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Gần chạm đích, tự chủ, chín muồi trong lĩnh vực thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Reflects Near completion, resilience, maturity in the domain of craft, practicality, and steady foundations."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Áp lực phút chót, cần giữ sức bền liên quan tới thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Highlights friction or Last-mile fatigue, protecting boundaries around craft, practicality, and steady foundations."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Gần chạm đích, tự chủ, chín muồi vào thực tế, kỹ năng và nền tảng bền vững như thế nào trong tuần này?",
+                "en": "How can you bring Near completion, resilience, maturity into craft, practicality, and steady foundations this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p09.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/p09.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_PENTACLES_09.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_PENTACLES_10",
+            "arcana": "MINOR",
+            "suit": "PENTACLES",
+            "number": 10,
+            "element": "Earth",
+            "astrology_correspondence": "Earth",
+            "name_i18n": {
+                "vi": "Ten of Pentacles (10 Tiền)",
+                "en": "Ten of Pentacles"
+            },
+            "keywords_upright": {
+                "vi": "Đỉnh chu kỳ, tổng kết, gánh vác trọn vẹn",
+                "en": "Culmination, completion, full responsibility"
+            },
+            "keywords_reversed": {
+                "vi": "Quá tải trách nhiệm, cần chia sẻ bớt",
+                "en": "Overload, delegating weight"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Đỉnh chu kỳ, tổng kết, gánh vác trọn vẹn trong lĩnh vực thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Reflects Culmination, completion, full responsibility in the domain of craft, practicality, and steady foundations."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Quá tải trách nhiệm, cần chia sẻ bớt liên quan tới thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Highlights friction or Overload, delegating weight around craft, practicality, and steady foundations."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Đỉnh chu kỳ, tổng kết, gánh vác trọn vẹn vào thực tế, kỹ năng và nền tảng bền vững như thế nào trong tuần này?",
+                "en": "How can you bring Culmination, completion, full responsibility into craft, practicality, and steady foundations this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p10.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/p10.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_PENTACLES_10.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_PENTACLES_11",
+            "arcana": "MINOR",
+            "suit": "PENTACLES",
+            "number": 11,
+            "element": "Earth",
+            "astrology_correspondence": "Earth",
+            "name_i18n": {
+                "vi": "Page of Pentacles (Tiểu Đồng Tiền)",
+                "en": "Page of Pentacles"
+            },
+            "keywords_upright": {
+                "vi": "Tò mò học hỏi, tin tức mới, khởi bước nhỏ",
+                "en": "Curiosity, learning mindset, fresh message"
+            },
+            "keywords_reversed": {
+                "vi": "Thiếu tập trung, ngại bắt đầu",
+                "en": "Restlessness, hesitation to learn"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Tò mò học hỏi, tin tức mới, khởi bước nhỏ trong lĩnh vực thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Reflects Curiosity, learning mindset, fresh message in the domain of craft, practicality, and steady foundations."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Thiếu tập trung, ngại bắt đầu liên quan tới thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Highlights friction or Restlessness, hesitation to learn around craft, practicality, and steady foundations."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Tò mò học hỏi, tin tức mới, khởi bước nhỏ vào thực tế, kỹ năng và nền tảng bền vững như thế nào trong tuần này?",
+                "en": "How can you bring Curiosity, learning mindset, fresh message into craft, practicality, and steady foundations this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p11.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/p11.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_PENTACLES_11.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_PENTACLES_12",
+            "arcana": "MINOR",
+            "suit": "PENTACLES",
+            "number": 12,
+            "element": "Earth",
+            "astrology_correspondence": "Earth",
+            "name_i18n": {
+                "vi": "Knight of Pentacles (Kỵ Sĩ Tiền)",
+                "en": "Knight of Pentacles"
+            },
+            "keywords_upright": {
+                "vi": "Xung lực hành động, theo đuổi mục tiêu",
+                "en": "Active pursuit, movement, commitment"
+            },
+            "keywords_reversed": {
+                "vi": "Hấp tấp hoặc thiếu nhất quán",
+                "en": "Impulsiveness or uneven pace"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Xung lực hành động, theo đuổi mục tiêu trong lĩnh vực thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Reflects Active pursuit, movement, commitment in the domain of craft, practicality, and steady foundations."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Hấp tấp hoặc thiếu nhất quán liên quan tới thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Highlights friction or Impulsiveness or uneven pace around craft, practicality, and steady foundations."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Xung lực hành động, theo đuổi mục tiêu vào thực tế, kỹ năng và nền tảng bền vững như thế nào trong tuần này?",
+                "en": "How can you bring Active pursuit, movement, commitment into craft, practicality, and steady foundations this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p12.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/p12.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_PENTACLES_12.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_PENTACLES_13",
+            "arcana": "MINOR",
+            "suit": "PENTACLES",
+            "number": 13,
+            "element": "Earth",
+            "astrology_correspondence": "Earth",
+            "name_i18n": {
+                "vi": "Queen of Pentacles (Hoàng Hậu Tiền)",
+                "en": "Queen of Pentacles"
+            },
+            "keywords_upright": {
+                "vi": "Chín muồi nội lực, thấu cảm và làm chủ",
+                "en": "Mature mastery, empathy, steady warmth"
+            },
+            "keywords_reversed": {
+                "vi": "Quá nhạy cảm hoặc tự thu mình",
+                "en": "Over-sensitivity or guardedness"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Chín muồi nội lực, thấu cảm và làm chủ trong lĩnh vực thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Reflects Mature mastery, empathy, steady warmth in the domain of craft, practicality, and steady foundations."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Quá nhạy cảm hoặc tự thu mình liên quan tới thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Highlights friction or Over-sensitivity or guardedness around craft, practicality, and steady foundations."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Chín muồi nội lực, thấu cảm và làm chủ vào thực tế, kỹ năng và nền tảng bền vững như thế nào trong tuần này?",
+                "en": "How can you bring Mature mastery, empathy, steady warmth into craft, practicality, and steady foundations this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p13.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/p13.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_PENTACLES_13.svg"
+        },
+        {
+            "canonical_code": "TAROT_RWS_PENTACLES_14",
+            "arcana": "MINOR",
+            "suit": "PENTACLES",
+            "number": 14,
+            "element": "Earth",
+            "astrology_correspondence": "Earth",
+            "name_i18n": {
+                "vi": "King of Pentacles (Quốc Vương Tiền)",
+                "en": "King of Pentacles"
+            },
+            "keywords_upright": {
+                "vi": "Tầm nhìn lãnh đạo, bản lĩnh và quản trị",
+                "en": "Leadership, seasoned stewardship, clarity"
+            },
+            "keywords_reversed": {
+                "vi": "Cứng nhắc hoặc kiểm soát quá tay",
+                "en": "Rigidity or over-management"
+            },
+            "meaning_upright": {
+                "vi": "Thể hiện trạng thái Tầm nhìn lãnh đạo, bản lĩnh và quản trị trong lĩnh vực thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Reflects Leadership, seasoned stewardship, clarity in the domain of craft, practicality, and steady foundations."
+            },
+            "meaning_reversed": {
+                "vi": "Lưu ý sự mất cân bằng hoặc Cứng nhắc hoặc kiểm soát quá tay liên quan tới thực tế, kỹ năng và nền tảng bền vững.",
+                "en": "Highlights friction or Rigidity or over-management around craft, practicality, and steady foundations."
+            },
+            "reflection_prompt": {
+                "vi": "Bạn có thể áp dụng tinh thần Tầm nhìn lãnh đạo, bản lĩnh và quản trị vào thực tế, kỹ năng và nền tảng bền vững như thế nào trong tuần này?",
+                "en": "How can you bring Leadership, seasoned stewardship, clarity into craft, practicality, and steady foundations this week?"
+            },
+            "image_url": "https://cdn.jsdelivr.net/gh/reginanka/tarot-cards@main/cards/p14.webp",
+            "fallback_image_url": "https://cdn.jsdelivr.net/gh/metabismuth/tarot-json@master/cards/p14.jpg",
+            "local_image_url": "/images/tarot/TAROT_RWS_PENTACLES_14.svg"
+        }
+    ],
+    "topics": {
+        "love": {
+            "vi": "Tình cảm",
+            "en": "Love & Relationships"
+        },
+        "finance": {
+            "vi": "Tài chính",
+            "en": "Finance & Resources"
+        },
+        "health": {
+            "vi": "Sức khỏe & Năng lượng",
+            "en": "Health & Energy"
+        },
+        "career": {
+            "vi": "Sự nghiệp",
+            "en": "Career & Vocation"
+        },
+        "general": {
+            "vi": "Tổng quan",
+            "en": "General Overview"
+        }
+    }
+}

@@ -1,0 +1,35 @@
+{
+  "system": "NUMEROLOGY",
+  "school": "Pythagorean Standard (Master 11/22/33)",
+  "version": "1.0.0",
+  "references": [
+    "Hans Decoz & Tom Monte (1994), Numerology: Key to Your Inner Self — Pythagorean Reduction & Master Numbers",
+    "Matthew Oliver Goodwin (1981), Numerology: The Complete Guide",
+    "ASTRA Vietnamese Diacritic Normalization & Pythagoras Reference v1.0.0"
+  ],
+  "letter_map": {
+    "A": 1, "J": 1, "S": 1,
+    "B": 2, "K": 2, "T": 2,
+    "C": 3, "L": 3, "U": 3,
+    "D": 4, "M": 4, "V": 4,
+    "E": 5, "N": 5, "W": 5,
+    "F": 6, "O": 6, "X": 6,
+    "G": 7, "P": 7, "Y": 7,
+    "H": 8, "Q": 8, "Z": 8,
+    "I": 9, "R": 9
+  },
+  "numbers": {
+    "1": { "archetype_i18n": { "vi": "Người Tiên Phong", "en": "The Pioneer" }, "keywords_i18n": { "vi": "Độc lập, chủ động, khởi tạo, bản lĩnh", "en": "Independence, initiative, originality, leadership" }, "meaning_i18n": { "vi": "Năng lượng khởi xướng mạnh mẽ, phát huy tốt nhất khi tự tin đi con đường riêng đi kèm sự lắng nghe.", "en": "Strong initiating drive that thrives when pairing self-reliance with open listening." } },
+    "2": { "archetype_i18n": { "vi": "Người Kết Nối", "en": "The Harmonizer" }, "keywords_i18n": { "vi": "Hợp tác, thấu cảm, tinh tế, cân bằng", "en": "Cooperation, diplomacy, empathy, balance" }, "meaning_i18n": { "vi": "Sức mạnh nằm ở sự nhạy bén trong quan hệ và khả năng dung hòa các góc nhìn khác biệt.", "en": "Strength lies in relational sensitivity and bridging differing perspectives." } },
+    "3": { "archetype_i18n": { "vi": "Người Biểu Đạt", "en": "The Communicator" }, "keywords_i18n": { "vi": "Sáng tạo, truyền cảm hứng, ngôn từ, lạc quan", "en": "Creativity, expression, optimism, storytelling" }, "meaning_i18n": { "vi": "Giàu năng lượng sáng tạo và giao tiếp; cần giữ kỷ luật tập trung để biến ý tưởng thành thành quả.", "en": "Rich creative and expressive energy; thrives when anchored by steady follow-through." } },
+    "4": { "archetype_i18n": { "vi": "Người Xây Nền", "en": "The Builder" }, "keywords_i18n": { "vi": "Kỷ luật, hệ thống, bền bỉ, thực tế", "en": "Structure, discipline, reliability, craftsmanship" }, "meaning_i18n": { "vi": "Ưu thế về tổ chức, quy trình và xây dựng nền tảng vững chắc lâu dài.", "en": "Excels at organization, systems, and creating durable foundations." } },
+    "5": { "archetype_i18n": { "vi": "Người Khám Phá", "en": "The Explorer" }, "keywords_i18n": { "vi": "Tự do, linh hoạt, trải nghiệm, thích nghi", "en": "Freedom, adaptability, curiosity, versatility" }, "meaning_i18n": { "vi": "Học hỏi nhanh qua trải nghiệm thực tế và thích nghi tốt với môi trường năng động.", "en": "Learns rapidly through experience and thrives in dynamic, evolving environments." } },
+    "6": { "archetype_i18n": { "vi": "Người Chăm Lo", "en": "The Steward" }, "keywords_i18n": { "vi": "Trách nhiệm, hài hòa, tận tâm, thẩm mỹ", "en": "Responsibility, care, harmony, service" }, "meaning_i18n": { "vi": "Đề cao sự gắn kết gia đình/cộng đồng và tạo ra không gian đáng tin cậy cho người xung quanh.", "en": "Values dependable stewardship, community harmony, and meaningful care." } },
+    "7": { "archetype_i18n": { "vi": "Người Chiêm Nghiệm", "en": "The Seeker" }, "keywords_i18n": { "vi": "Phân tích, chiều sâu, học thuật, trực giác", "en": "Analysis, depth, inquiry, discernment" }, "meaning_i18n": { "vi": "Ưa sự rõ ràng có cơ sở và đào sâu bản chất vấn đề; cần cân bằng giữa nghiên cứu và chia sẻ thực tế.", "en": "Drawn to deep understanding and verifiable truth; shines when sharing insights practically." } },
+    "8": { "archetype_i18n": { "vi": "Người Quản Trị", "en": "The Executive" }, "keywords_i18n": { "vi": "Hiệu quả, tầm nhìn thực tế, nguồn lực, bản lĩnh", "en": "Execution, stewardship, material mastery, resilience" }, "meaning_i18n": { "vi": "Có năng lực điều phối nguồn lực và biến tầm nhìn thành kết quả đo lường được.", "en": "Capable of coordinating resources and turning strategy into measurable outcomes." } },
+    "9": { "archetype_i18n": { "vi": "Người Nhân Văn", "en": "The Humanitarian" }, "keywords_i18n": { "vi": "Bao dung, tổng kết, tầm nhìn rộng, phụng sự", "en": "Compassion, wisdom, completion, broad vision" }, "meaning_i18n": { "vi": "Hướng tới giá trị cộng đồng và bài học trưởng thành qua việc buông bỏ những giới hạn cũ.", "en": "Oriented toward wider contribution and wisdom gained through completing cycles." } },
+    "11": { "archetype_i18n": { "vi": "Số Bậc Thầy 11 — Trực Giác Sáng Rõ", "en": "Master 11 — Intuitive Illuminator" }, "keywords_i18n": { "vi": "Trực giác cao, truyền cảm hứng, nhạy cảm (nền số 2)", "en": "Heightened intuition, inspiration, sensitivity (base 2)" }, "meaning_i18n": { "vi": "Mang biên độ trực giác và cảm hứng mạnh; cần giữ thói quen thực tế để cân bằng độ nhạy cảm.", "en": "Carries strong intuitive insight and inspirational reach; benefits from grounding routines." } },
+    "22": { "archetype_i18n": { "vi": "Số Bậc Thầy 22 — Kiến Trúc Sư Tầm Cỡ", "en": "Master 22 — Master Builder" }, "keywords_i18n": { "vi": "Tầm nhìn lớn + thực thi kỷ luật (nền số 4)", "en": "Large-scale vision + disciplined execution (base 4)" }, "meaning_i18n": { "vi": "Kết hợp khả năng nhìn xa với kỷ luật xây dựng hệ thống có giá trị bền vững cho cộng đồng.", "en": "Unites ambitious vision with the practical discipline to build lasting systems." } },
+    "33": { "archetype_i18n": { "vi": "Số Bậc Thầy 33 — Người Dẫn Dắt Từ Bi", "en": "Master 33 — Master Teacher" }, "keywords_i18n": { "vi": "Phụng sự sâu sắc, chữa lành, giáo dục (nền số 6)", "en": "Compassionate guidance, mentorship, service (base 6)" }, "meaning_i18n": { "vi": "Nhấn mạnh vai trò đồng hành, chia sẻ tri thức và nâng đỡ tinh thần bền vững.", "en": "Highlights uplifting mentorship, teaching, and steady compassionate leadership." } }
+  }
+}

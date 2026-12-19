@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASTRA — Modern Mystic Interactive Prototype (Stage 3)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- Left Navigation Sidebar (Monochrome Minimalist) -->
+    <aside class="sidebar" id="sidebar" aria-label="Điều hướng ASTRA">
+      <button type="button" class="brand" data-screen="landing">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>
+          <span class="brand-title">ASTRA</span>
+          <span class="brand-sub" data-i18n="brandSub">Modern Mystic · Prototype</span>
+        </span>
+      </button>
+
+      <nav class="nav-group" aria-label="Khám phá">
+        <div class="nav-group-label" data-i18n="navCore">Tổng quan</div>
+        <button type="button" class="nav-item" data-screen="landing">
+          <span class="nav-item-left"><span class="nav-icon">◇</span><span data-i18n="s_landing">Landing Page</span></span>
+          <span class="badge badge-neutral">MVP</span>
+        </button>
+        <button type="button" class="nav-item" data-screen="dashboard">
+          <span class="nav-item-left"><span class="nav-icon">⊞</span><span data-i18n="s_dashboard">Dashboard</span></span>
+          <span class="badge badge-neutral">MVP</span>
+        </button>
+      </nav>
+
+      <nav class="nav-group" aria-label="5 Hệ thống huyền học">
+        <div class="nav-group-label" data-i18n="navSystems">5 Hệ thống Huyền học</div>
+        <button type="button" class="nav-item" data-screen="tarot">
+          <span class="nav-item-left"><span class="nav-icon">❖</span><span data-i18n="s_tarot">Tarot Reading</span></span>
+          <span class="badge badge-neutral">MVP</span>
+        </button>
+        <button type="button" class="nav-item" data-screen="horoscope">
+          <span class="nav-item-left"><span class="nav-icon">☀</span><span data-i18n="s_horoscope">Zodiac / Horoscope</span></span>
+          <span class="badge badge-neutral">MVP</span>
+        </button>
+        <button type="button" class="nav-item" data-screen="astrology">
+          <span class="nav-item-left"><span class="nav-icon">☉</span><span data-i18n="s_astrology">Astrology Chart</span></span>
+          <span class="badge badge-neutral">MVP</span>
+        </button>
+        <button type="button" class="nav-item" data-screen="numerology">
+          <span class="nav-item-left"><span class="nav-icon">△</span><span data-i18n="s_numerology">Numerology</span></span>
+          <span class="badge badge-neutral">MVP</span>
+        </button>
+        <button type="button" class="nav-item" data-screen="tuvi">
+          <span class="nav-item-left"><span class="nav-icon">▦</span><span data-i18n="s_tuvi">Tử vi phương Đông</span></span>
+          <span class="badge badge-neutral">MVP</span>
+        </button>
+      </nav>
+
+      <nav class="nav-group" aria-label="Tổng hợp và AI">
+        <div class="nav-group-label" data-i18n="navSynthesis">Tổng hợp & AI</div>
+        <button type="button" class="nav-item" data-screen="unified">
+          <span class="nav-item-left"><span class="nav-icon">◎</span><span data-i18n="s_unified">Unified Reading</span></span>
+          <span class="badge badge-mvp">Core</span>
+        </button>
+        <button type="button" class="nav-item" data-screen="ai">
+          <span class="nav-item-left"><span class="nav-icon">✧</span><span data-i18n="s_ai">AI Companion</span></span>
+          <span class="badge badge-neutral">MVP</span>
+        </button>
+      </nav>
+
+      <nav class="nav-group" aria-label="Marketplace">
+        <div class="nav-group-label" data-i18n="navMarketplace">Human Expert</div>
+        <button type="button" class="nav-item" data-screen="reader">
+          <span class="nav-item-left"><span class="nav-icon">○</span><span data-i18n="s_reader">Reader Profile</span></span>
+          <span class="badge badge-p15">P1.5</span>
+        </button>
+        <button type="button" class="nav-item" data-screen="booking">
+          <span class="nav-item-left"><span class="nav-icon">◷</span><span data-i18n="s_booking">Booking</span></span>
+          <span class="badge badge-p15">P1.5</span>
+        </button>
+      </nav>
+
+      <nav class="nav-group" aria-label="Tài khoản và Quản trị">
+        <div class="nav-group-label" data-i18n="navAccount">Cá nhân & Quản trị</div>
+        <button type="button" class="nav-item" data-screen="profile">
+          <span class="nav-item-left"><span class="nav-icon">●</span><span data-i18n="s_profile">User Profile</span></span>
+          <span class="badge badge-neutral">MVP</span>
+        </button>
+        <button type="button" class="nav-item" data-screen="admin">
+          <span class="nav-item-left"><span class="nav-icon">⚙</span><span data-i18n="s_admin">Admin Dashboard</span></span>
+          <span class="badge badge-neutral">Ops</span>
+        </button>
+      </nav>
+    </aside>
+
+    <!-- Main Content Column -->
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="menu-btn" id="menu-btn" aria-label="Mở menu điều hướng">☰</button>
+          <div class="topbar-title-wrap">
+            <h1 class="topbar-title" id="topbar-title">Unified Reading</h1>
+            <span class="badge badge-mvp" id="topbar-phase">MVP 1.0 · Miễn phí</span>
+          </div>
+        </div>
+
+        <div class="topbar-controls">
+          <div class="segmented" role="group" aria-label="Xem trước trạng thái giao diện" id="state-switcher">
+            <button type="button" data-ui-state="default" class="active">Default</button>
+            <button type="button" data-ui-state="loading">Loading</button>
+            <button type="button" data-ui-state="empty">Empty</button>
+            <button type="button" data-ui-state="error">Error</button>
+            <button type="button" data-ui-state="success">Success</button>
+          </div>
+
+          <div class="segmented" role="group" aria-label="Chọn giao diện sáng tối" id="theme-switcher">
+            <button type="button" data-theme-val="light">☀ Light</button>
+            <button type="button" data-theme-val="dark" class="active">☾ Dark</button>
+          </div>
+
+          <div class="segmented" role="group" aria-label="Chọn ngôn ngữ" id="lang-switcher">
+            <button type="button" data-lang="vi" class="active">VI</button>
+            <button type="button" data-lang="en">EN</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="screen-container" id="screen-root" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Điều hướng di động">
+    <button type="button" data-screen="dashboard"><span>⊞</span><span data-i18n="m_home">Tổng quan</span></button>
+    <button type="button" data-screen="tarot"><span>❖</span><span>Tarot</span></button>
+    <button type="button" data-screen="unified"><span>◎</span><span>Unified</span></button>
+    <button type="button" data-screen="ai"><span>✧</span><span>AI</span></button>
+    <button type="button" data-screen="profile"><span>●</span><span data-i18n="m_profile">Hồ sơ</span></button>
+  </nav>
+
+  <!-- Native Accessible Modal Dialog for Grounded Knowledge Base Citations -->
+  <dialog id="citation-dialog" class="astra-dialog" closedby="any" aria-labelledby="citation-title">
+    <div class="stack-md">
+      <div class="flex-between">
+        <span class="badge badge-success" id="citation-badge">SME Verified · Published</span>
+        <form method="dialog">
+          <button type="submit" class="btn btn-ghost btn-sm" aria-label="Đóng">✕</button>
+        </form>
+      </div>
+      <h1 id="citation-title" style="font-size: 1.3rem;">Nguồn tri thức chuẩn</h1>
+      <p id="citation-body" class="text-secondary"></p>
+      <div class="card-subtle">
+        <div class="text-muted" style="margin-bottom: 4px;">Trường phái & Nguồn gốc (Knowledge Library)</div>
+        <div class="mono" id="citation-meta"></div>
+      </div>
+      <form method="dialog" style="display: flex; justify-content: flex-end;">
+        <button type="submit" class="btn btn-primary btn-sm" autofocus>Đóng</button>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 360">
+  <rect width="220" height="360" rx="12" fill="#171d2c"/>
+  <rect x="8" y="8" width="204" height="344" rx="8" fill="none" stroke="#c8b08a" stroke-width="1.5"/>
+  <rect x="16" y="16" width="188" height="328" rx="5" fill="none" stroke="#c8b08a" stroke-width="0.6" opacity="0.45"/>
+  <text x="110" y="48" text-anchor="middle" fill="#c8b08a" font-family="Georgia, serif" font-size="20" font-weight="bold">XV</text>
+  <circle cx="110" cy="168" r="56" fill="rgba(200,176,138,0.08)" stroke="#c8b08a" stroke-width="1.2"/>
+  <text x="110" y="182" text-anchor="middle" fill="#e5cfa8" font-family="serif" font-size="44">✦</text>
+  <text x="110" y="272" text-anchor="middle" fill="#f3f4f6" font-family="sans-serif" font-size="13" font-weight="600">The Devil</text>
+  <text x="110" y="294" text-anchor="middle" fill="#8e98ad" font-family="monospace" font-size="10">Earth</text>
+</svg>
